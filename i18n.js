@@ -91,14 +91,14 @@ window.I18N = {
     award2Desc:      { zh:'加拿大市场全球化数字营销，KPI 超额达成。', tw:'加拿大市場全球化數位行銷，KPI 超額達成。', en:'Canada global marketing; KPI exceeded.' },
 
     /* capabilities */
-    cap1:            { zh:'品牌叙事', tw:'品牌敘事', en:'Brand Storytelling' },
-    cap1Desc:        { zh:'从品牌诉求与产品卖点出发，寻找让观众记住的视觉切口。', tw:'從品牌訴求與產品賣點出發，尋找讓觀眾記住的視覺切口。', en:'Starting from brand needs and product strengths to find a visual hook audiences remember.' },
-    cap2:            { zh:'增长视觉开发', tw:'增長視覺開發', en:'Growth Visual Development' },
-    cap2Desc:        { zh:'在创意与数据之间建立统一语言，让生成服务于真实转化。', tw:'在創意與數據之間建立統一語言，讓生成服務於真實轉化。', en:'A shared language between creativity and data, making generation serve real conversion.' },
-    cap3:            { zh:'影像完成度', tw:'影像完成度', en:'Frame & Motion' },
-    cap3Desc:        { zh:'以影视后期经验判断镜头、光影与节奏，在自研短片中持续试验。', tw:'以影視後期經驗判斷鏡頭、光影與節奏，在自研短片中持續試驗。', en:'Post-production judgment on framing, light and rhythm, tested in self-initiated films.' },
-    cap4:            { zh:'商业协作', tw:'商業協作', en:'Commercial Collaboration' },
-    cap4Desc:        { zh:'应对工期与反馈，把快速迭代、视觉判断和团队协作落实到交付。', tw:'應對工期與回饋，把快速迭代、視覺判斷和團隊協作落實到交付。', en:'Handling timelines and feedback with fast iteration, visual judgment and teamwork.' }
+    cap1:            { zh:'品牌与增长视觉', tw:'品牌與增長視覺', en:'Brand & Growth Visual' },
+    cap1Desc:        { zh:'从品牌规范到投放素材，用统一的视觉语言贯穿全渠道。', tw:'從品牌規範到投放素材，用統一的視覺語言貫穿全渠道。', en:'From brand guidelines to ad assets, one visual language across every channel.' },
+    cap2:            { zh:'3D 与渲染', tw:'3D 與渲染', en:'3D & Rendering' },
+    cap2Desc:        { zh:'把抽象的金融利益点，做成有重量、可感知的 3D 视觉资产。', tw:'把抽象的金融利益點，做成有重量、可感知的 3D 視覺資產。', en:'Turning abstract financial benefits into tangible, weighty 3D assets.' },
+    cap3:            { zh:'视频与动效', tw:'視頻與動效', en:'Video & Motion' },
+    cap3Desc:        { zh:'真人、3D、AI 多形式混合，为投放提供高频可迭代的影片素材。', tw:'真人、3D、AI 多形式混合，為投放提供高頻可迭代的影片素材。', en:'Live action, 3D and AI combined for rapidly iterable ad films.' },
+    cap4:            { zh:'AI 工作流', tw:'AI 工作流', en:'AI Workflow' },
+    cap4Desc:        { zh:'把 AIGC 嵌入创意发散到素材输出的全流程，落地周期缩短 60%+。', tw:'把 AIGC 嵌入創意發散到素材輸出的全流程，落地週期縮短 60%+。', en:'AIGC across ideation to output, cutting delivery time by 60%+.' }
   },
 
   /* 履历 / 荣誉按索引翻译 */

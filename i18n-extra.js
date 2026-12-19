@@ -81,14 +81,14 @@
     award1Desc:{ja:'計測可能な広告クリエイティブ体系を構築し、Q2のコストを125万ドル削減。',es:'Sistema de creativos medibles; ahorró 1,25 M USD en costes en Q2.'},
     award2:{ja:'チーム業績賞',es:'Premio al Rendimiento del Equipo'},
     award2Desc:{ja:'カナダ市場のグローバル展開でKPIを大幅超過達成。',es:'Impulso global en Canadá; KPI superados con holgura.'},
-    cap1:{ja:'ブランドストーリー',es:'Narrativa de Marca'},
-    cap1Desc:{ja:'ブランドの要求と製品の強みから、記憶に残る視覚の入口を見つける。',es:'Desde las necesidades de marca y fortalezas del producto hasta un gancho visual memorable.'},
-    cap2:{ja:'グロースビジュアル開発',es:'Desarrollo Visual de Crecimiento'},
-    cap2Desc:{ja:'創造性とデータを共通言語でつなぎ、生成を実際の転換に役立てる。',es:'Un lenguaje común entre creatividad y datos para que la generación sirva a la conversión real.'},
-    cap3:{ja:'映像の完成度',es:'Imagen y Movimiento'},
-    cap3Desc:{ja:'ポストプロダクションの経験で構図・光・リズムを判断し、自主制作で試す。',es:'Criterio de postproducción en encuadre, luz y ritmo, probado en cortos propios.'},
-    cap4:{ja:'商業コラボレーション',es:'Colaboración Comercial'},
-    cap4Desc:{ja:'納期とフィードバックに対応し、素早い反復・視覚判断・チーム協力を届ける。',es:'Gestionar plazos y comentarios con iteración rápida, criterio visual y trabajo en equipo.'}
+    cap1:{ja:'ブランドとグロースのビジュアル',es:'Visual de Marca y Crecimiento'},
+    cap1Desc:{ja:'ブランド規範から広告素材まで、統一した視覚言語で全チャネルを貫く。',es:'De las normas de marca a los anuncios, un mismo lenguaje visual en todos los canales.'},
+    cap2:{ja:'3Dとレンダリング',es:'3D y Renderizado'},
+    cap2Desc:{ja:'抽象的な金融の利点を、重みと質感のある3Dビジュアルにする。',es:'Convertir beneficios financieros abstractos en activos 3D tangibles.'},
+    cap3:{ja:'映像とモーション',es:'Vídeo y Motion'},
+    cap3Desc:{ja:'実写・3D・AIを混在させ、広告用に反復可能な映像素材を提供。',es:'Live action, 3D y AI combinados para vídeos publicitarios iterables.'},
+    cap4:{ja:'AIワークフロー',es:'Flujo de Trabajo IA'},
+    cap4Desc:{ja:'AIGCを企画から素材出力まで組み込み、納期を60%以上短縮。',es:'AIGC de la ideación a la entrega, reduciendo plazos en más de un 60%.'}
   };
 
   var projects = {
