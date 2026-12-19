@@ -98,14 +98,14 @@
   var heroBg=$('#heroBg'), heroVideo=$('#heroVideo'), bgIdx=0, bgTimer=null;
   // 交替排列：图片与视频穿插，保证每屏都出现高级品牌影像
   var SLIDES=[
-    {t:'img', s:'assets/clean/gift-open.webp'},
+    {t:'img', s:'assets/stills/ikea.jpg'},
     {t:'vid', s:'assets/clean/hero-brand-gift.mp4'},
-    {t:'img', s:'assets/clean/gift-stack.webp'},
+    {t:'img', s:'assets/stills/underarmour.jpg'},
     {t:'vid', s:'assets/clean/hero-brand-money.mp4'},
     {t:'img', s:'assets/clean/film-ikea.webp'},
     {t:'vid', s:'assets/clean/hero-brand-reveal.mp4'},
-    {t:'img', s:'assets/clean/gift-base.webp'},
-    {t:'img', s:'assets/clean/film-ua.webp'}
+    {t:'img', s:'assets/clean/film-ua.webp'},
+    {t:'img', s:'assets/clean/gift-base.webp'}
   ];
   function showSlide(i){
     if(i<0||i>=SLIDES.length) return;

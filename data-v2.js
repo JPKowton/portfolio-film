@@ -748,14 +748,14 @@ window.PORTFOLIO_DATA = {
       "en": "BRAND & GROWTH",
       "title": "品牌与增长视觉",
       "desc": "从品牌规范到投放素材，用统一的视觉语言贯穿全渠道。",
-      "img": "assets/clean/gift-open.webp"
+      "img": "assets/stills/ikea.jpg"
     },
     {
       "no": "02",
       "en": "3D & RENDERING",
       "title": "3D 与渲染",
       "desc": "把抽象的金融利益点，做成有重量、可感知的 3D 视觉资产。",
-      "img": "assets/clean/gift-stack.webp"
+      "img": "assets/stills/underarmour.jpg"
     },
     {
       "no": "03",
