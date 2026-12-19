@@ -19,9 +19,10 @@
     <span class="brand-txt"><b id="navName">列粤湘</b><small id="navRole">BRAND &amp; GROWTH VISUAL DESIGN</small></span>
   </a>
   <nav class="links">
-    <a href="#work"><span data-i18n="navWork">精选作品</span> <sup id="navCount">14</sup></a>
+    <a href="#selected" data-i18n="navSelected">精选</a>
+    <a href="#work" data-i18n="navWork">全部作品</a>
     <a href="#about" data-i18n="navAbout">关于我</a>
-    <a href="#capability" data-i18n="navCapability">创作能力</a>
+    <a href="#capability" data-i18n="navCapability">工作方式</a>
   </nav>
   <div class="nav-right">
     <div class="lang-switch" id="langSwitch" role="group" aria-label="Language">
@@ -51,6 +52,8 @@
       <span class="row"><span class="word" id="heroL3" data-i18n="heroLine3">BEYOND PIXELS</span></span>
     </h1>
 
+    <p class="hero-statement" data-i18n="heroStatement">我把品牌诉求，做成能被记住、也能被衡量的画面。</p>
+
     <div class="hero-bottom">
       <div class="hero-side">
         <div class="kicker" data-i18n="kicker">CREATIVE · BRAND · VISUAL</div>
@@ -61,9 +64,13 @@
         </div>
       </div>
       <div class="hero-cta">
-        <p class="hero-sub" id="heroSub" data-i18n="heroSub">从品牌视觉到最终成片。</p>
+        <div class="hero-facts" id="heroFacts">
+          <div><b>8+</b><span data-i18n="factYears">年设计经验</span></div>
+          <div><b>454%</b><span data-i18n="factCtr">CTR 提升</span></div>
+          <div><b>60%+</b><span data-i18n="factTime">交付周期缩短</span></div>
+        </div>
         <div class="cta-row">
-          <a href="#work" class="btn btn-solid"><span data-i18n="browseWork">浏览精选作品</span> <sup id="heroCount">14</sup> <span>↗</span></a>
+          <a href="#selected" class="btn btn-solid"><span data-i18n="browseWork">浏览精选作品</span> <sup id="heroCount">5</sup> <span>↗</span></a>
           <a href="resume.pdf" class="btn btn-ghost" id="resumeLink"><span data-i18n="viewResume">查看简历</span> <span>↗</span></a>
         </div>
       </div>
@@ -83,19 +90,38 @@
   </a>
 </section>
 
-<!-- ============ WORK ============ -->
+<!-- ============ SELECTED / 精选 ============ -->
+<section class="section selected-sec" id="selected">
+  <div class="sec-head">
+    <div class="sec-head-main">
+      <div class="sec-index" data-i18n="selectedIndex">01 / SELECTED WORK</div>
+      <h2 class="sec-title"><span data-i18n="selectedTitle1">五个项目，</span><br><span data-i18n="selectedTitle2">看懂我的工作。</span></h2>
+      <p class="selected-lead" data-i18n="selectedLead">从品牌体系到增长投放，每个项目都从一个问题出发，以可衡量的结果收尾。</p>
+    </div>
+  </div>
+  <div class="selected-list" id="selectedList"></div>
+</section>
+
+<!-- ============ ARCHIVE / 全量档案 ============ -->
 <section class="section work-sec" id="work">
   <div class="sec-head">
     <div class="sec-head-main">
-      <div class="sec-index" data-i18n="workIndex">01 / SELECTED WORK</div>
-      <h2 class="sec-title"><span data-i18n="workTitle1">让作品，</span><br><span data-i18n="workTitle2">先说话。</span></h2>
+      <div class="sec-index" data-i18n="workIndex">02 / FULL ARCHIVE</div>
+      <h2 class="sec-title"><span data-i18n="workTitle1">全部作品，</span><br><span data-i18n="workTitle2">按类型查看。</span></h2>
     </div>
   </div>
-  <div class="work-toolbar">
-    <div class="filters" id="filters"></div>
-    <div class="toolbar-right"><span id="projTotal">14 PROJECTS</span></div>
+  <div class="archive-toggle-wrap">
+    <button class="archive-toggle" id="archiveToggle" aria-expanded="false">
+      <span data-i18n="archiveShow">展开全部 14 个作品，按类型浏览</span> <span class="at-arrow">↓</span>
+    </button>
   </div>
-  <div class="projects" id="projectsGrid"></div>
+  <div class="archive-body" id="archiveBody">
+    <div class="work-toolbar">
+      <div class="filters" id="filters"></div>
+      <div class="toolbar-right"><span id="projTotal">14 PROJECTS</span></div>
+    </div>
+    <div class="projects" id="projectsGrid"></div>
+  </div>
   <div class="work-end">
     <div><span data-i18n="workEnd">END OF SELECTED WORKS</span></div>
     <a href="#about" data-i18n="meetMe">认识镜头背后的我 ↗</a>

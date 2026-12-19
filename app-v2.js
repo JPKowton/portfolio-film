@@ -83,12 +83,15 @@
     fill('#awards',a.awards||[],'awards','title','desc');
 
     var cg=$('#capGrid'); cg.innerHTML='';
+    var CAP_PROJ=['01','03','10','09'];
     (D.capabilities||[]).forEach(function(c,i){
-      var d=document.createElement('div'); d.className='cap';
+      var d=document.createElement('div'); d.className='cap cap-text';
       var title=ui('cap'+(i+1))||c.title, desc=ui('cap'+(i+1)+'Desc')||c.desc;
+      var proj=(D.projects||[]).filter(function(x){return x.frame===CAP_PROJ[i];})[0];
       d.innerHTML='<div class="top"><span>'+c.no+' / '+c.en+'</span><span>'+ui('creativeAbility')+'</span></div>'+
-        '<h3>'+title+'</h3><p>'+desc+'</p><img src="'+c.img+'" alt="'+title+'" loading="lazy"><span class="see">'+ui('seeWork')+'</span>';
-      d.addEventListener('click',function(){ lightbox(c.img); });
+        '<h3>'+title+'</h3><p>'+desc+'</p>'+
+        '<button class="see">'+ui('seeWork')+' <span>↗</span></button>';
+      d.querySelector('.see').addEventListener('click',function(){ if(proj) openCase(proj); });
       cg.appendChild(d);
     });
 
@@ -160,6 +163,31 @@
       fb.appendChild(b);
     });
   }
+  /* ---------- selected works — 5 projects, each with a measurable outcome ---------- */
+  var SELECTED=['01','03','10','09','11'];
+  function renderSelected(){
+    var box=$('#selectedList'); if(!box) return; box.innerHTML='';
+    SELECTED.forEach(function(frame,idx){
+      var p=(D.projects||[]).filter(function(x){return x.frame===frame;})[0];
+      if(!p) return;
+      var results=(p.case&&p.case.results)||[];
+      var metrics=results.slice(0,2).map(function(r,i){
+        var tr=caseText(p,'results',i)||r;
+        return '<div class="sel-metric"><b>'+(tr.value||'')+'</b><span>'+(tr.metric||'')+'</span></div>';
+      }).join('');
+      var row=document.createElement('article'); row.className='sel-row';
+      row.innerHTML=
+        '<div class="sel-visual"><img src="'+p.cover+'" alt="'+pt(p,'title')+'" loading="lazy"><span class="sel-no">'+('0'+(idx+1))+'</span></div>'+
+        '<div class="sel-copy"><div class="sel-meta"><span>'+pt(p,'tag')+'</span><span>'+p.client+'</span></div>'+
+        '<h3>'+pt(p,'title')+'</h3><p class="sel-sum">'+caseText(p,'summary')+'</p>'+
+        '<div class="sel-results">'+metrics+'</div>'+
+        '<button class="sel-open">'+ui('viewCase')+' <span>↗</span></button></div>';
+      row.querySelector('.sel-open').addEventListener('click',function(){ openCase(p); });
+      row.querySelector('.sel-visual').addEventListener('click',function(){ openCase(p); });
+      box.appendChild(row);
+    });
+  }
+
   /* 视频作品在网格里直接播放视频（竖屏合集 = 4 条视频） */
   var VIDEO_SETS={
     '06':['assets/real/video/moo-tfsa-live.mp4'],
@@ -289,8 +317,24 @@
     b.addEventListener('click',function(){ LANG=b.dataset.lang; localStorage.setItem('pf_lang',LANG); renderAll(); });
   });
 
+  /* ---------- archive expand/collapse ---------- */
+  var at=$('#archiveToggle'), ab=$('#archiveBody');
+  function openArchive(){ if(ab && !ab.classList.contains('open')) at.click(); }
+  $$('a[href="#work"]').forEach(function(a){ a.addEventListener('click',openArchive); });
+  if(location.hash==='#work') setTimeout(openArchive,100);
+  if(at && ab){
+    at.addEventListener('click',function(){
+      var open=ab.classList.toggle('open');
+      at.classList.toggle('open',open);
+      at.setAttribute('aria-expanded',open?'true':'false');
+      var lab=at.querySelector('[data-i18n]');
+      if(lab) lab.textContent=ui(open?'archiveHide':'archiveShow');
+      if(open){ watchGridVideos(); }
+    });
+  }
+
   function renderAll(){
-    applyStatic(); renderProfile(); initBgs(); renderFilters(); renderProjects();
+    applyStatic(); renderProfile(); initBgs(); renderSelected(); renderFilters(); renderProjects();
   }
   renderAll();
 
