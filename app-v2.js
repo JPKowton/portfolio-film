@@ -92,7 +92,6 @@
       cg.appendChild(d);
     });
 
-    var pill=$('#heroPill1'); if(pill) pill.style.backgroundImage='url("assets/clean/gift-base.webp")';
   }
 
   /* ---------- hero background — 高级品牌图片 + 视频混合轮播 ---------- */
