@@ -52,11 +52,11 @@
     setText($('#navCount'),n); setText($('#heroCount'),n); setText($('#projTotal'),n+' '+ui('projects'));
     setText($('#heroIdent'),ui('heroTopLine'));
     setText($('#signName'),p.nameEn?p.nameEn.toUpperCase():'');
-    setText($('#heroTagline'),ui('tagline')); setText($('#heroSub'),ui('heroSub'));
+    setText($('#heroSub'),ui('heroSub'));
     var an=$('#aboutName'); if(an) an.textContent=p.nameCn||'';
     setText($('#aboutEn'),p.nameEn||'');
     setText($('#aboutRole'),p.roleEn);
-    setText($('#aboutQuote'),ui('aboutLead')); setText($('#aboutCurrent'),ui('aboutCurrent'));
+    setText($('#aboutCurrent'),ui('aboutCurrent'));
     if(p.email){ var ml=$('#mailLink'); ml.href='mailto:'+p.email; ml.textContent=p.email+' ↗'; }
     if(p.zcool) $('#zcoolLink').href=p.zcool;
 
@@ -169,7 +169,8 @@
       h+='<div class="res"><div class="res-m">'+(r.metric||'')+'</div><div class="res-v">'+(r.value||'')+'</div><div class="res-n">'+(r.note||'')+'</div></div>';
     });
     h+='</div></div>';
-    h+='<div class="case-section"><h4>LEARNINGS / 收获</h4><p>'+caseText(p,'learnings')+'</p></div>';
+    var learn=caseText(p,'learnings');
+    if(learn){ h+='<div class="case-section"><h4>LEARNINGS / 收获</h4><p>'+learn+'</p></div>'; }
     h+='</div>';
     caseScroll.innerHTML=h;
     caseScroll.scrollTop=0;

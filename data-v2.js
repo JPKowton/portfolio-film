@@ -13,7 +13,7 @@ window.PORTFOLIO_DATA = {
     "heroLine1": "BRAND",
     "heroLine2": "GROWTH",
     "heroLine3": "BEYOND PIXELS",
-    "intro": "8 年+ 海外金融科技增长设计经验。品牌视觉、增长创意、3D 与 AI 影像——用数据验证每一次视觉表达。",
+    "intro": "8 年+ 海外金融科技增长设计经验。品牌视觉、增长创意、3D 与 AI 影像。",
     "location": "深圳 / Shenzhen",
     "email": "kowton@163.com",
     "zcool": "https://www.zcool.com.cn/u/14804034",
@@ -44,9 +44,9 @@ window.PORTFOLIO_DATA = {
       },
       {
         "num": "14",
-        "label": "深度案例",
+        "label": "案例",
         "en": "Case studies",
-        "tw": "深度案例",
+        "tw": "案例",
         "ja": "ケーススタディ",
         "es": "Casos de estudio"
       }
@@ -123,8 +123,8 @@ window.PORTFOLIO_DATA = {
       "video": "",
       "summary": "统筹 HK Global 市场全渠道品牌视觉，主导应用商店简介页视觉体系升级。",
       "case": {
-        "challenge": "OSL 作为香港首家持牌上市数字资产平台，需要在强监管、高信任门槛的市场里，建立专业且可信赖的品牌视觉语言。",
-        "role": "主导品牌视觉体系搭建与全渠道物料输出，负责视觉标准制定、应用商店简介页视觉升级与模板库沉淀。",
+        "challenge": "OSL 作为香港首家持牌上市数字资产平台，需要在强监管、高信任门槛的市场里，建立品牌视觉语言。",
+        "role": "主导品牌视觉体系搭建与全渠道物料输出，负责视觉标准制定、应用商店简介页视觉升级。",
         "process": [
           "梳理品牌核心信息：持牌合规、机构级托管、低费率三大卖点",
           "以银卡与实体币种作为视觉锚点，建立可延展的 3D 视觉体系",
@@ -143,7 +143,7 @@ window.PORTFOLIO_DATA = {
             "note": "降幅 63%"
           }
         ],
-        "learnings": "强监管行业的增长设计，信任感与转化率并不冲突——视觉的专业度本身就是转化资产。"
+        "learnings": "强监管行业的增长设计，信任感与转化率并不冲突。"
       }
     },
     {
@@ -225,7 +225,7 @@ window.PORTFOLIO_DATA = {
           {
             "metric": "视觉资产",
             "value": "可复用 3D 库",
-            "note": "沉淀为模板"
+            "note": ""
           }
         ],
         "learnings": "3D 的价值不只是好看，而是把抽象的利益变成有重量、可感知的物件。"
@@ -567,7 +567,7 @@ window.PORTFOLIO_DATA = {
             "note": "个人风格"
           }
         ],
-        "learnings": "作品集本身就是一次版式系统的自我证明，一致性比单页漂亮更重要。"
+        "learnings": "一致性比单页漂亮更重要。"
       }
     },
     {
@@ -701,11 +701,11 @@ window.PORTFOLIO_DATA = {
     }
   ],
   "about": {
-    "lead": "用视觉与数据讲故事。\n让每一份交付，都经得起结果验证。",
+    "lead": "",
     "current": "OSL 集团 · 海外金融科技增长设计师",
     "body": [
       "8 年+ 视觉设计经验，先后服务富途控股（moomoo）、OSL 集团、华为钱包、德信与腾讯，覆盖金融科技、数字服务与海外互联网行业。",
-      "擅长品牌视觉体系搭建、3D 建模渲染与视频制作、UI 动效，并以数据驱动设计迭代。深度使用 Comfy UI、Claude Code、Cursor、Codex 等 AIGC 工具，主导搭建 AI 真人视频 Workflow，落地周期缩短 60%+。"
+      "擅长品牌视觉体系搭建、3D 建模渲染与视频制作、UI 动效，并以数据驱动设计迭代。使用 Comfy UI、Claude Code、Cursor、Codex 等 AIGC 工具，主导搭建 AI 真人视频 Workflow，落地周期缩短 60%+。"
     ],
     "timeline": [
       {
@@ -716,12 +716,12 @@ window.PORTFOLIO_DATA = {
       {
         "year": "2023—25",
         "role": "富途控股 moomoo · 海外增长设计师",
-        "desc": "主导加拿大与马来西亚市场多平台广告创意全链路。"
+        "desc": "主导加拿大与马来西亚市场多平台广告创意。"
       },
       {
         "year": "2022—23",
         "role": "德信 / 传音 · 海外增长设计师",
-        "desc": "统筹非洲市场广告视频动效全链路。"
+        "desc": "统筹非洲市场广告视频动效。"
       },
       {
         "year": "2018—22",
@@ -738,7 +738,7 @@ window.PORTFOLIO_DATA = {
       {
         "year": "2024 Q4",
         "title": "团队业绩奖",
-        "desc": "加拿大市场全球化数字营销攻坚，KPI 显著超额达成。"
+        "desc": "加拿大市场全球化数字营销，KPI 超额达成。"
       }
     ]
   },

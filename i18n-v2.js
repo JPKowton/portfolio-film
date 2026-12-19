@@ -5,9 +5,9 @@ window.I18N.projects = {
       "tag": "品牌視覺",
       "title": "OSL 品牌視覺體系升級",
       "summary": "統籌 HK Global 全通路品牌視覺，主導應用商店簡介頁視覺體系升級。",
-      "challenge": "OSL 作為香港首家持牌上市數字資產平台，需要在強監管、高信任門檻的市場建立專業可信的品牌視覺語言。",
-      "role": "主導品牌視覺體系搭建與全通路物料輸出，負責視覺標準制定、應用商店簡介頁升級與模板庫沉澱。",
-      "learnings": "強監管行業的增長設計，信任感與轉化率並不衝突——視覺的專業度本身就是轉化資產。",
+      "challenge": "OSL 作為香港首家持牌上市數字資產平台，需要在強監管、高信任門檻的市場建立品牌視覺語言。",
+      "role": "主導品牌視覺體系搭建與全通路物料輸出，負責視覺標準制定、應用商店簡介頁升級與。",
+      "learnings": "強監管行業的增長設計，信任感與轉化率並不衝突。",
       "process": [
         "梳理持牌合規、機構級託管、低費率三大賣點",
         "以銀卡與實體幣建立可延展的 3D 視覺體系",
@@ -32,8 +32,8 @@ window.I18N.projects = {
       "title": "OSL brand identity upgrade",
       "summary": "Led HK Global omnichannel brand identity and the App Store CPP visual system upgrade.",
       "challenge": "As Hong Kong's first licensed listed digital asset platform, OSL needed a professional, trustworthy visual language in a heavily regulated market.",
-      "role": "Led the brand visual system and omnichannel asset output, owning visual standards, the App Store CPP upgrade, and template library building.",
-      "learnings": "In regulated fintech, trust and conversion are not in conflict — visual professionalism is itself a conversion asset.",
+      "role": "Led the brand visual system and omnichannel asset output, owning visual standards, the App Store CPP upgrade, ",
+      "learnings": "In regulated fintech, trust and conversion are not in conflict.",
       "process": [
         "Defined three core messages: licensing, institutional custody, low fees",
         "Built a scalable 3D visual system around silver cards and physical coins",
@@ -59,7 +59,7 @@ window.I18N.projects = {
       "summary": "HK Global の全チャネルブランドとアプリストアCPPを刷新。",
       "challenge": "香港初のライセンス上場デジタル資産プラットフォームとして、規制の厳しい市場で信頼できる視覚言語が必要でした。",
       "role": "ブランド視覚体系と全チャネル素材を主導し、規格・アプリストアCPP・テンプレート構築を担当。",
-      "learnings": "規制産業では、信頼と転換は両立する——視覚の専門性そのものが転換資産です。",
+      "learnings": "規制産業では、信頼と転換は両立する。",
       "process": [
         "ライセンス・機関級保管・低手数料의3つの訴求を整理",
         "銀カードと硬貨で拡張可能な3D視覚体系を構築",
@@ -230,7 +230,7 @@ window.I18N.projects = {
         {
           "metric": "視覺資產",
           "value": "可複用 3D 庫",
-          "note": "沉澱為模板"
+          "note": ""
         }
       ]
     },
@@ -240,7 +240,7 @@ window.I18N.projects = {
       "summary": "Making the rebate a tangible visual promise with 3D cards and cash.",
       "challenge": "A high cash rebate needs to feel real and substantial; flat numbers lack credibility and memorability.",
       "role": "Led 3D scene building, material rendering and multi-version output.",
-      "learnings": "3D is not just about beauty — it turns abstract benefits into weighted, tangible objects.",
+      "learnings": "",
       "process": [
         "Built a value scene with green card and rock base",
         "Layered HKD 29,000 typography and cash elements",
@@ -1031,7 +1031,7 @@ window.I18N.projects = {
       "summary": "55 張版式構成系統化作品集頁面，展示從品牌視覺到數據可視化的版式能力。",
       "challenge": "需要一套能同時承載品牌案例、數據圖表與過程展示的版式系統。",
       "role": "負責整個作品集的版式設計、視覺統一與資訊層級。",
-      "learnings": "作品集本身就是一次版式系統的自我證明，一致性比單頁漂亮更重要。",
+      "learnings": "一致性比單頁漂亮更重要。",
       "process": [
         "建立網格、字體階與色彩規範",
         "為品牌類、數據類、過程類內容設計不同版式模板",
@@ -1285,7 +1285,7 @@ window.I18N.projects = {
       "summary": "CNBC街景と権威ある文脈でライセンスプラットフォームの信頼を構築。",
       "challenge": "新興デジタル資産プラットフォームは権威ある文脈を借りて、迅速に正規で信頼できる印象を与える必要があります。",
       "role": "権威ある文脈の視覚統合と多言語適応を主導。",
-      "learnings": "信頼は文脈の借用で構築できます——ブランドを権威ある環境に置くことです。",
+      "learnings": "信頼は文脈の借用で構築できます。",
       "process": [
         "CNBC街景を背景にして金融の権威感を演出",
         "ブランド核心情報と多言語版を重ねて表示",
@@ -1363,7 +1363,7 @@ window.I18N.projects = {
       "summary": "A set of vertical growth films for overseas markets across live-action, 3D and AI.",
       "challenge": "Overseas campaigns need high-frequency, multi-format video; a single production method cannot cover it all.",
       "role": "Owned video creative, asset coordination and mixed-format production.",
-      "learnings": "Growth video is not about one format — it's the mass-production of one message in many expressions.",
+      "learnings": "",
       "process": [
         "Live-action built realism and trust",
         "3D animation explained features and benefits",
