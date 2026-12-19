@@ -107,15 +107,28 @@
   $('#bgBtn').addEventListener('click',function(){if(bgs.length){bgIdx=(bgIdx+1)%bgs.length;setBg(bgIdx)}});
   setInterval(function(){if(window.scrollY<200&&bgs.length>1){bgIdx=(bgIdx+1)%bgs.length;setBg(bgIdx)}},6000);
 
-  /* ---------- works grid ---------- */
+  /* ---------- works grid — grouped into big collections ---------- */
   var activeFilter='all';
+  var GROUPS=[
+    {key:'brandprint', n:'01', cats:['brand','print','graphic'],
+     label:{zh:'品牌与平面',tw:'品牌與平面',en:'BRAND & PRINT',ja:'ブランドと印刷',es:'MARCA Y GRÁFICO'}},
+    {key:'3d', n:'02', cats:['3d'],
+     label:{zh:'3D 影像',tw:'3D 影像',en:'3D VISUALS',ja:'3D ビジュアル',es:'VISUALES 3D'}},
+    {key:'video', n:'03', cats:['video'],
+     label:{zh:'视频广告',tw:'視頻廣告',en:'VIDEO ADS',ja:'動画広告',es:'ANUNCIOS DE VÍDEO'}}
+  ];
+  function grpText(g){ return g.label[LANG]!=null ? g.label[LANG] : g.label.zh; }
   function renderFilters(){
     var fb=$('#filters'); fb.innerHTML='';
-    (D.categories||[]).forEach(function(c){
-      var b=document.createElement('button'); b.textContent=catLabel(c.key); b.dataset.key=c.key;
-      if(c.key===activeFilter) b.classList.add('on');
+    var all={key:'all',label:{zh:'全部',tw:'全部',en:'ALL',ja:'すべて',es:'TODO'}};
+    var list=[all].concat(GROUPS);
+    list.forEach(function(g){
+      var b=document.createElement('button');
+      b.textContent = g.label ? (g.label[LANG]||g.label.zh) : catLabel(g.key);
+      b.dataset.key=g.key;
+      if(g.key===activeFilter) b.classList.add('on');
       b.addEventListener('click',function(){
-        activeFilter=c.key;
+        activeFilter=g.key;
         fb.querySelectorAll('button').forEach(function(x){x.classList.remove('on')}); b.classList.add('on');
         applyFilter();
       });
@@ -124,26 +137,31 @@
   }
   function renderProjects(){
     var grid=$('#projectsGrid'); grid.innerHTML='';
-    (D.projects||[]).forEach(function(p){
-      var card=document.createElement('article');
-      // 平铺该作品的所有图片，完整显示不裁切
-      var imgs=(p.images&&p.images.length)?p.images:[p.cover];
-      var cells=imgs.map(function(im){
-        return '<div class="media-cell"><img src="'+im+'" alt="'+p.title+'" loading="lazy"></div>';
-      }).join('');
-      card.className='card'+(p.size==='wide'?' wide':'')+(imgs.length===1?' single':''); card.dataset.cat=p.cat;
-      card.innerHTML='<div class="media media-grid">'+cells+
-        '<span class="badge">'+pt(p,'tag')+'</span><span class="frame-no">FRAME / '+p.frame+'</span>'+
-        '<span class="card-arrow">↗</span></div>'+
-        '<div class="info"><div class="en">'+p.client+' / '+p.en+'</div><div class="row"><h3>'+pt(p,'title')+'</h3></div>'+
-        '<p class="card-sum">'+caseText(p,'summary')+'</p></div>';
-      card.addEventListener('click',function(){ openCase(p); });
-      grid.appendChild(card);
+    GROUPS.forEach(function(g){
+      var members=(D.projects||[]).filter(function(p){ return g.cats.indexOf(p.cat)>=0; });
+      if(!members.length) return;
+      var block=document.createElement('section');
+      block.className='cat-block'; block.dataset.group=g.key;
+      var totalImgs=members.reduce(function(a,p){ return a+((p.images&&p.images.length)?p.images.length:1); },0);
+      var head=document.createElement('div'); head.className='cat-block-head';
+      head.innerHTML='<span class="cat-no">'+g.n+' / 03</span><h3>'+grpText(g)+'</h3><span class="cat-count">'+members.length+' '+(LANG==='zh'||LANG==='tw'?'件':'WORKS')+'</span>';
+      var wall=document.createElement('div'); wall.className='cat-wall';
+      members.forEach(function(p){
+        var imgs=(p.images&&p.images.length)?p.images:[p.cover];
+        imgs.forEach(function(im){
+          var cell=document.createElement('figure'); cell.className='cat-cell';
+          cell.innerHTML='<img src="'+im+'" alt="'+pt(p,'title')+'" loading="lazy"><figcaption>'+pt(p,'title')+'</figcaption>';
+          cell.addEventListener('click',function(){ openCase(p); });
+          wall.appendChild(cell);
+        });
+      });
+      block.appendChild(head); block.appendChild(wall);
+      grid.appendChild(block);
     });
     applyFilter();
   }
   function applyFilter(){
-    $$('.card').forEach(function(c){ c.classList.toggle('hidden', activeFilter!=='all' && c.dataset.cat!==activeFilter); });
+    $$('.cat-block').forEach(function(b){ b.classList.toggle('hidden', activeFilter!=='all' && b.dataset.group!==activeFilter); });
   }
 
   /* ---------- case panel ---------- */
