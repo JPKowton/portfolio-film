@@ -1,0 +1,30 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器 / 临时文件
+*.swp
+*.tmp
+*.log
+.vscode/
+.idea/
+
+# 本地验证截图与脚本（如有）
+verify*.py
+shoot.py
+capture.py
+*-shot.png
+hero-new.png
+work-new.png
+v2-*.png
+lang-*.png
+final-*.png
+preview-*.png
+thumb-*.png
+candidates-sheet.jpg
+posters-sheet.jpg
+stills-sheet.jpg
+
+# 源 PDF（体积大，不算站点内容；简历副本 resume.pdf 保留）
+*.afpub

@@ -1,0 +1,24 @@
+# Netlify 自动部署配置
+# 连接 GitHub 仓库后，每次 push 到 main 分支都会自动重新部署
+
+[build]
+  publish = "."
+  command = ""
+
+# 无需构建：这是纯静态站点，直接以仓库根目录为发布目录
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# 安全与缓存头
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
