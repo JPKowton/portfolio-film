@@ -126,8 +126,13 @@
     var grid=$('#projectsGrid'); grid.innerHTML='';
     (D.projects||[]).forEach(function(p){
       var card=document.createElement('article');
-      card.className='card'+(p.size==='wide'?' wide':''); card.dataset.cat=p.cat;
-      card.innerHTML='<div class="media"><img src="'+p.cover+'" alt="'+p.title+'" loading="lazy">'+
+      // 平铺该作品的所有图片，完整显示不裁切
+      var imgs=(p.images&&p.images.length)?p.images:[p.cover];
+      var cells=imgs.map(function(im){
+        return '<div class="media-cell"><img src="'+im+'" alt="'+p.title+'" loading="lazy"></div>';
+      }).join('');
+      card.className='card'+(p.size==='wide'?' wide':'')+(imgs.length===1?' single':''); card.dataset.cat=p.cat;
+      card.innerHTML='<div class="media media-grid">'+cells+
         '<span class="badge">'+pt(p,'tag')+'</span><span class="frame-no">FRAME / '+p.frame+'</span>'+
         '<span class="card-arrow">↗</span></div>'+
         '<div class="info"><div class="en">'+p.client+' / '+p.en+'</div><div class="row"><h3>'+pt(p,'title')+'</h3></div>'+
