@@ -157,6 +157,30 @@
       fb.appendChild(b);
     });
   }
+  /* 视频作品在网格里直接播放视频（竖屏合集 = 4 条视频） */
+  var VIDEO_SETS={
+    '06':['assets/real/video/moo-tfsa-live.mp4'],
+    '08':['assets/real/video/moo-s100.mp4'],
+    '09':['assets/real/video/moo-gemini.mp4'],
+    '10':['assets/real/video/moo-smartcash.mp4'],
+    '14':['assets/real/video/moo-tfsa-live.mp4','assets/real/video/moo-smartcash.mp4','assets/real/video/moo-s100.mp4','assets/real/video/moo-gemini.mp4']
+  };
+  var gridObserver=null;
+  function watchGridVideos(){
+    if(gridObserver) return;
+    if(!('IntersectionObserver' in window)){
+      $$('.cat-video-cell video').forEach(function(v){ var p=v.play(); if(p&&p.catch)p.catch(function(){}); });
+      return;
+    }
+    gridObserver=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var v=e.target;
+        if(e.isIntersecting){ var p=v.play(); if(p&&p.catch)p.catch(function(){}); }
+        else { try{v.pause();}catch(err){} }
+      });
+    },{rootMargin:'120px'});
+    $$('.cat-video-cell video').forEach(function(v){ gridObserver.observe(v); });
+  }
   function renderProjects(){
     var grid=$('#projectsGrid'); grid.innerHTML='';
     GROUPS.forEach(function(g){
@@ -164,12 +188,23 @@
       if(!members.length) return;
       var block=document.createElement('section');
       block.className='cat-block'; block.dataset.group=g.key;
-      var totalImgs=members.reduce(function(a,p){ return a+((p.images&&p.images.length)?p.images.length:1); },0);
       var head=document.createElement('div'); head.className='cat-block-head';
       head.innerHTML='<span class="cat-no">'+g.n+' / 03</span><h3>'+grpText(g)+'</h3><span class="cat-count">'+members.length+' '+(LANG==='zh'||LANG==='tw'?'件':'WORKS')+'</span>';
       var wall=document.createElement('div'); wall.className='cat-wall';
       members.forEach(function(p){
-        var imgs=(p.images&&p.images.length)?p.images:[p.cover];
+        var vids=VIDEO_SETS[p.frame]||(p.video?[p.video]:[]);
+        var posters=(p.images||[]).filter(function(im){ return im.indexOf('assets/real/video/')>=0 && /\.jpg$/.test(im); });
+        vids.forEach(function(vp,vi){
+          var cell=document.createElement('figure'); cell.className='cat-cell cat-video-cell';
+          var poster=posters[vi]||(p.images&&p.images[0])||p.cover||'';
+          cell.innerHTML='<video src="'+vp+'" muted loop playsinline preload="metadata" poster="'+poster+'"></video>'+
+            '<span class="video-badge">▶ VIDEO</span><figcaption>'+pt(p,'title')+'</figcaption>';
+          cell.addEventListener('click',function(){ openCase(p); });
+          wall.appendChild(cell);
+        });
+        // 有视频的作品只展示视频，不再铺静态图（避免把 AI 生成图误当成视频展示）
+        var imgs=vids.length ? [] : (p.images||[]).filter(function(im){ return !(im.indexOf('assets/real/video/')>=0 && /\.jpg$/.test(im)); });
+        if(!imgs.length && !vids.length) imgs=[p.cover];
         imgs.forEach(function(im){
           var cell=document.createElement('figure'); cell.className='cat-cell';
           cell.innerHTML='<img src="'+im+'" alt="'+pt(p,'title')+'" loading="lazy"><figcaption>'+pt(p,'title')+'</figcaption>';
@@ -180,6 +215,7 @@
       block.appendChild(head); block.appendChild(wall);
       grid.appendChild(block);
     });
+    watchGridVideos();
     applyFilter();
   }
   function applyFilter(){

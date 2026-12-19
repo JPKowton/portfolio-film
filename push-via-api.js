@@ -35,12 +35,30 @@ function headers() {
 }
 
 async function api(url, opts) {
-  const r = await fetch(url, Object.assign({ headers: headers() }, opts));
-  const txt = await r.text();
-  let data;
-  try { data = JSON.parse(txt); } catch(e) { data = txt; }
-  if (!r.ok) throw new Error(`${r.status} ${url} :: ${typeof data==='object' ? (data.message||JSON.stringify(data).slice(0,200)) : String(data).slice(0,200)}`);
-  return data;
+  const body = opts && opts.body;
+  for (let attempt = 0; attempt < 5; attempt++) {
+    let r, txt, data;
+    try {
+      r = await fetch(url, Object.assign({ headers: headers() }, opts));
+      txt = await r.text();
+    } catch(e) {
+      if (attempt === 4) throw new Error(`network ${url} :: ${e.message}`);
+      await new Promise(res => setTimeout(res, 1200 * (attempt + 1)));
+      continue;
+    }
+    try { data = JSON.parse(txt); } catch(e) { data = txt; }
+    if (r.ok) return data;
+    // 代理偶发返回 HTML 错误页（400/502），重试
+    const html = typeof data === 'string' && /<html/i.test(data);
+    const retryable = html || r.status === 429 || r.status >= 500;
+    if (retryable && attempt < 4) {
+      console.log(`  retry ${attempt + 1}/4 ${r.status} ${url.split('/').pop()}`);
+      await new Promise(res => setTimeout(res, 1500 * (attempt + 1)));
+      if (body) opts.body = body;
+      continue;
+    }
+    throw new Error(`${r.status} ${url} :: ${typeof data==='object' ? (data.message||JSON.stringify(data).slice(0,200)) : String(data).slice(0,200)}`);
+  }
 }
 
 function walk(dir, base, out) {
