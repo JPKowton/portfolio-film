@@ -41,6 +41,8 @@ img{display:block;width:100%}a{color:inherit;text-decoration:none}button{font-fa
 /* ---------- HERO ---------- */
 .hero{position:relative;min-height:0;overflow:hidden;display:flex;align-items:center}
 .hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:grayscale(.35) brightness(.38) contrast(1.05);transition:background-image .8s}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.35) brightness(.38) contrast(1.05);opacity:0;transition:opacity .9s;pointer-events:none}
+.hero-video.on{opacity:1}
 .hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,13,15,.82),rgba(13,13,15,.35) 60%,rgba(13,13,15,.7)),linear-gradient(180deg,rgba(13,13,15,.55),transparent 30%,rgba(13,13,15,.9))}
 .hero-grain{position:absolute;inset:0;opacity:.06;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .hero-inner{position:relative;z-index:2;width:100%;max-width:var(--max);margin:0 auto;padding:88px 4vw 60px;display:flex;flex-direction:column;gap:0}

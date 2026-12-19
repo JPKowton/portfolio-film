@@ -95,17 +95,39 @@
     var pill=$('#heroPill1'); if(pill) pill.style.backgroundImage='url("assets/clean/gift-base.webp")';
   }
 
-  /* ---------- hero background ---------- */
-  var bgs=[], bgIdx=0, heroBg=$('#heroBg');
-  function setBg(i){ if(i>=0&&i<bgs.length&&bgs[i]) heroBg.style.backgroundImage='url("'+bgs[i]+'")'; }
-  function initBgs(){
-    // 只用无内嵌文字的干净视觉做背景，避免与首屏大标题打架
-    bgs=['assets/clean/gift-open.webp','assets/clean/gift-stack.webp','assets/clean/film-ikea.webp','assets/clean/gift-base.webp','assets/clean/film-ua.webp'];
-    setBg(0);
+  /* ---------- hero background — 高级品牌图片 + 视频混合轮播 ---------- */
+  var heroBg=$('#heroBg'), heroVideo=$('#heroVideo'), bgIdx=0, bgTimer=null;
+  // 交替排列：图片与视频穿插，保证每屏都出现高级品牌影像
+  var SLIDES=[
+    {t:'img', s:'assets/clean/gift-open.webp'},
+    {t:'vid', s:'assets/clean/hero-brand-gift.mp4'},
+    {t:'img', s:'assets/clean/gift-stack.webp'},
+    {t:'vid', s:'assets/clean/hero-brand-money.mp4'},
+    {t:'img', s:'assets/clean/film-ikea.webp'},
+    {t:'vid', s:'assets/clean/hero-brand-reveal.mp4'},
+    {t:'img', s:'assets/clean/gift-base.webp'},
+    {t:'img', s:'assets/clean/film-ua.webp'}
+  ];
+  function showSlide(i){
+    if(i<0||i>=SLIDES.length) return;
+    var sl=SLIDES[i];
+    if(sl.t==='vid'){
+      heroVideo.src=sl.s;
+      heroVideo.classList.add('on');
+      var pr=heroVideo.play(); if(pr&&pr.catch) pr.catch(function(){});
+    }else{
+      heroVideo.classList.remove('on');
+      try{heroVideo.pause();}catch(e){}
+      heroBg.style.backgroundImage='url("'+sl.s+'")';
+    }
   }
-  $('#replayBtn').addEventListener('click',function(){bgIdx=0;setBg(0);window.scrollTo({top:0,behavior:'smooth'})});
-  $('#bgBtn').addEventListener('click',function(){if(bgs.length){bgIdx=(bgIdx+1)%bgs.length;setBg(bgIdx)}});
-  setInterval(function(){if(window.scrollY<200&&bgs.length>1){bgIdx=(bgIdx+1)%bgs.length;setBg(bgIdx)}},6000);
+  function schedule(){
+    clearInterval(bgTimer);
+    bgTimer=setInterval(function(){ if(window.scrollY<200){ bgIdx=(bgIdx+1)%SLIDES.length; showSlide(bgIdx); } },6000);
+  }
+  function initBgs(){ showSlide(0); schedule(); }
+  $('#replayBtn').addEventListener('click',function(){bgIdx=0;showSlide(0);schedule();window.scrollTo({top:0,behavior:'smooth'})});
+  $('#bgBtn').addEventListener('click',function(){bgIdx=(bgIdx+1)%SLIDES.length;showSlide(bgIdx);schedule()});
 
   /* ---------- works grid — grouped into big collections ---------- */
   var activeFilter='all';
