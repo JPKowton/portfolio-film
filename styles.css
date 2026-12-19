@@ -120,6 +120,7 @@ img{display:block;width:100%}a{color:inherit;text-decoration:none}button{font-fa
 .cat-block-head h3{font-size:clamp(26px,3.6vw,46px);font-weight:700;letter-spacing:-.03em;line-height:1}
 .cat-block-head .cat-count{margin-left:auto;font-size:10px;letter-spacing:.14em;color:var(--mut);white-space:nowrap}
 .cat-wall{columns:3;column-gap:10px}
+.cat-empty{font-size:12px;letter-spacing:.16em;color:#666;padding:34px 0}
 .cat-cell{position:relative;break-inside:avoid;margin:0 0 10px;background:var(--bg-card);border:1px solid var(--line);border-radius:4px;overflow:hidden;cursor:pointer}
 .cat-cell img,.cat-cell video{width:100%;height:auto;display:block;filter:brightness(.92);transition:filter .35s}
 .cat-cell:hover img,.cat-cell:hover video{filter:brightness(1.05)}

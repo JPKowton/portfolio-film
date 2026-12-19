@@ -131,12 +131,16 @@
   /* ---------- works grid — grouped into big collections ---------- */
   var activeFilter='all';
   var GROUPS=[
-    {key:'brandprint', n:'01', cats:['brand','print','graphic'],
-     label:{zh:'品牌与平面',tw:'品牌與平面',en:'BRAND & PRINT',ja:'ブランドと印刷',es:'MARCA Y GRÁFICO'}},
-    {key:'3d', n:'02', cats:['3d'],
-     label:{zh:'3D 影像',tw:'3D 影像',en:'3D VISUALS',ja:'3D ビジュアル',es:'VISUALES 3D'}},
+    {key:'brand', n:'01', cats:['brand'],
+     label:{zh:'品牌视觉',tw:'品牌視覺',en:'BRAND',ja:'ブランド',es:'MARCA'}},
+    {key:'print', n:'02', cats:['print','graphic'],
+     label:{zh:'平面广告',tw:'平面廣告',en:'PRINT',ja:'印刷広告',es:'PUBLICIDAD'}},
     {key:'video', n:'03', cats:['video'],
-     label:{zh:'视频广告',tw:'視頻廣告',en:'VIDEO ADS',ja:'動画広告',es:'ANUNCIOS DE VÍDEO'}}
+     label:{zh:'视频广告',tw:'視頻廣告',en:'VIDEO ADS',ja:'動画広告',es:'VÍDEO'}},
+    {key:'webui', n:'04', cats:['webui'],
+     label:{zh:'Web/UI',tw:'Web/UI',en:'Web/UI',ja:'Web/UI',es:'Web/UI'}},
+    {key:'3d', n:'05', cats:['3d'],
+     label:{zh:'3D',tw:'3D',en:'3D',ja:'3D',es:'3D'}}
   ];
   function grpText(g){ return g.label[LANG]!=null ? g.label[LANG] : g.label.zh; }
   function renderFilters(){
@@ -184,12 +188,19 @@
     var grid=$('#projectsGrid'); grid.innerHTML='';
     GROUPS.forEach(function(g){
       var members=(D.projects||[]).filter(function(p){ return g.cats.indexOf(p.cat)>=0; });
-      if(!members.length) return;
       var block=document.createElement('section');
       block.className='cat-block'; block.dataset.group=g.key;
       var head=document.createElement('div'); head.className='cat-block-head';
-      head.innerHTML='<span class="cat-no">'+g.n+' / 03</span><h3>'+grpText(g)+'</h3><span class="cat-count">'+members.length+' '+(LANG==='zh'||LANG==='tw'?'件':'WORKS')+'</span>';
+      head.innerHTML='<span class="cat-no">'+g.n+' / 0'+GROUPS.length+'</span><h3>'+grpText(g)+'</h3><span class="cat-count">'+members.length+' '+(LANG==='zh'||LANG==='tw'?'件':'WORKS')+'</span>';
       var wall=document.createElement('div'); wall.className='cat-wall';
+      if(!members.length){
+        wall.className='cat-wall cat-empty';
+        var emptyMap={zh:'暂无作品',tw:'暫無作品',en:'NO WORKS YET',ja:'作品は準備中',es:'SIN TRABAJOS'};
+        wall.textContent=emptyMap[LANG]||emptyMap.zh;
+        block.appendChild(head); block.appendChild(wall);
+        grid.appendChild(block);
+        return;
+      }
       members.forEach(function(p){
         var vids=VIDEO_SETS[p.frame]||(p.video?[p.video]:[]);
         var posters=(p.images||[]).filter(function(im){ return im.indexOf('assets/real/video/')>=0 && /\.jpg$/.test(im); });
