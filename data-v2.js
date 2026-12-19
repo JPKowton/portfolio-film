@@ -748,28 +748,28 @@ window.PORTFOLIO_DATA = {
       "en": "BRAND & GROWTH",
       "title": "品牌与增长视觉",
       "desc": "从品牌规范到投放素材，用统一的视觉语言贯穿全渠道。",
-      "img": "assets/real/osl/osl-01.webp"
+      "img": "assets/clean/gift-open.webp"
     },
     {
       "no": "02",
       "en": "3D & RENDERING",
       "title": "3D 与渲染",
       "desc": "把抽象的金融利益点，做成有重量、可感知的 3D 视觉资产。",
-      "img": "assets/real/osl/osl-05.webp"
+      "img": "assets/clean/gift-stack.webp"
     },
     {
       "no": "03",
       "en": "VIDEO & MOTION",
       "title": "视频与动效",
       "desc": "真人、3D、AI 多形式混合，为投放提供高频可迭代的影片素材。",
-      "img": "assets/real/video/moo-tfsa-live.jpg"
+      "img": "assets/clean/film-ikea.webp"
     },
     {
       "no": "04",
       "en": "AI WORKFLOW",
       "title": "AI 工作流",
       "desc": "把 AIGC 嵌入创意发散到素材输出的全流程，落地周期缩短 60%+。",
-      "img": "assets/real/moomoo/moo-16.webp"
+      "img": "assets/clean/film-ua.webp"
     }
   ]
 };

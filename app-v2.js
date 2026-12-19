@@ -92,15 +92,15 @@
       cg.appendChild(d);
     });
 
-    var pill=$('#heroPill1'); if(pill) pill.style.backgroundImage='url("assets/real/osl/osl-01.webp")';
+    var pill=$('#heroPill1'); if(pill) pill.style.backgroundImage='url("assets/clean/gift-base.webp")';
   }
 
   /* ---------- hero background ---------- */
   var bgs=[], bgIdx=0, heroBg=$('#heroBg');
   function setBg(i){ if(i>=0&&i<bgs.length&&bgs[i]) heroBg.style.backgroundImage='url("'+bgs[i]+'")'; }
   function initBgs(){
-    bgs=(D.featured||[]).map(function(f){return f.img}).filter(Boolean);
-    (D.projects||[]).slice(0,10).forEach(function(p){ if(p.cover&&bgs.indexOf(p.cover)<0) bgs.push(p.cover); });
+    // 只用无内嵌文字的干净视觉做背景，避免与首屏大标题打架
+    bgs=['assets/clean/gift-open.webp','assets/clean/gift-stack.webp','assets/clean/film-ikea.webp','assets/clean/gift-base.webp','assets/clean/film-ua.webp'];
     setBg(0);
   }
   $('#replayBtn').addEventListener('click',function(){bgIdx=0;setBg(0);window.scrollTo({top:0,behavior:'smooth'})});
