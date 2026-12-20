@@ -189,19 +189,20 @@
   }
 
   /* 视频作品在网格里直接播放视频（竖屏合集 = 4 条视频） */
+  /* 每个视频单元用「视频自身的真实帧」做海报（不是别的静态广告图），保证未播放时显示的也是视频画面 */
   var VIDEO_SETS={
-    '06':['assets/real/video/moo-tfsa-live.mp4'],
-    '08':['assets/real/video/moo-s100.mp4'],
-    '09':['assets/real/video/moo-gemini.mp4'],
-    '10':['assets/real/video/moo-smartcash.mp4']
+    '06':[{src:'assets/real/video/moo-tfsa-live.mp4', poster:'assets/real/video/moo-tfsa-live.jpg'}],
+    '08':[{src:'assets/real/video/moo-s100.mp4',     poster:'assets/real/video/moo-s100.jpg'}],
+    '09':[{src:'assets/real/video/moo-gemini.mp4',   poster:'assets/real/video/moo-gemini.jpg'}],
+    '10':[{src:'assets/real/video/moo-smartcash.mp4',poster:'assets/real/video/moo-smartcash.jpg'}]
   };
   var gridObserver=null;
   function watchGridVideos(){
-    if(gridObserver) return;
     if(!('IntersectionObserver' in window)){
       $$('.cat-video-cell video').forEach(function(v){ var p=v.play(); if(p&&p.catch)p.catch(function(){}); });
       return;
     }
+    if(gridObserver) gridObserver.disconnect();
     gridObserver=new IntersectionObserver(function(entries){
       entries.forEach(function(e){
         var v=e.target;
@@ -228,11 +229,15 @@
     var wall=$('#projectsGrid'); wall.innerHTML='';
     (D.projects||[]).forEach(function(p){
       var gk=catToGroup(p.cat);
-      var vids=VIDEO_SETS[p.frame]||(p.video?[p.video]:[]);
+      var rawVids=VIDEO_SETS[p.frame]||(p.video?[p.video]:[]);
       var posters=(p.images||[]).filter(function(im){ return im.indexOf('assets/real/video/')>=0 && /\.jpg$/.test(im); });
-      vids.forEach(function(vp,vi){
-        var poster=posters[vi]||(p.images&&p.images[0])||p.cover||'';
-        addCell(wall,'<video src="'+vp+'" muted loop playsinline preload="metadata" poster="'+poster+'"></video>'+
+      var vids=rawVids.map(function(v,vi){
+        if(typeof v==='string') return {src:v, poster:posters[vi]||v.replace(/\.mp4$/,'.jpg')};
+        return v;
+      });
+      vids.forEach(function(v){
+        var poster=v.poster||(p.images&&p.images[0])||p.cover||'';
+        addCell(wall,'<video src="'+v.src+'" muted loop playsinline preload="metadata" poster="'+poster+'"></video>'+
           '<span class="video-badge">▶ VIDEO</span><figcaption>'+pt(p,'title')+'</figcaption>',gk,p,true);
       });
       var imgs=vids.length ? [] : (p.images||[]).filter(function(im){ return !(im.indexOf('assets/real/video/')>=0 && /\.jpg$/.test(im)); });
