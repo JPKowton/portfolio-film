@@ -257,7 +257,9 @@
     applyFilter();
   }
   function applyFilter(){
-    $$('.cat-block').forEach(function(b){ b.classList.toggle('hidden', activeFilter!=='all' && b.dataset.group!==activeFilter); });
+    var isAll=activeFilter==='all';
+    var sl=$('#selectedList'); if(sl) sl.style.display=isAll?'':'none';
+    $$('.cat-block').forEach(function(b){ b.classList.toggle('hidden', !isAll && b.dataset.group!==activeFilter); });
   }
 
   /* ---------- case panel ---------- */
