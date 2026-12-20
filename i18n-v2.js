@@ -3,105 +3,105 @@ window.I18N.projects = {
   "01": {
     "tw": {
       "tag": "品牌視覺",
-      "title": "OSL 品牌視覺體系升級",
-      "summary": "統籌 HK Global 全通路品牌視覺，主導應用商店簡介頁視覺體系升級。",
-      "challenge": "OSL 作為香港首家持牌上市數字資產平台，需要在強監管、高信任門檻的市場建立品牌視覺語言。",
-      "role": "主導品牌視覺體系搭建與全通路物料輸出，負責視覺標準制定、應用商店簡介頁升級與。",
-      "learnings": "強監管行業的增長設計，信任感與轉化率並不衝突。",
+      "title": "香港首家持牌上市 · 平台主視覺",
+      "summary": "香港首家持牌上市數字資產服務平台的主視覺，以銀卡與 BTC / ETH 幣傳達持牌、合規與機構級託管。",
+      "challenge": "香港首家持牌上市的數字資產平台，上市主視覺要在強監管語境裡講清「持牌、合規、機構級託管」的信任感。",
+      "role": "負責 OSL HK Global 品牌視覺輸出，完成上市主視覺的 3D 視覺執行與簡繁雙語版本。",
+      "learnings": "持牌與合規資質本身，就是上市主視覺最有力的畫面元素。",
       "process": [
-        "梳理持牌合規、機構級託管、低費率三大賣點",
-        "以銀卡與實體幣建立可延展的 3D 視覺體系",
-        "統一字體、色彩與版式規範，適配多觸點",
-        "輸出簡/繁/英多語言版本"
+        "以銀卡作為品牌核心符號，搭配 BTC / ETH 立體幣點明數字資產屬性",
+        "把 HKEX 863.HK 與最高 10 億美金保險覆蓋做成版面主體資訊",
+        "深色背景配銀灰金屬質感，突出持牌與機構級託管的穩重感",
+        "輸出簡體與繁體版本，覆蓋香港本地中文語境"
       ],
       "results": [
         {
-          "metric": "CTR 提升",
-          "value": "0.83% → 4.6%",
-          "note": "+454%"
+          "metric": "上市代碼",
+          "value": "HKEX 863.HK",
+          "note": "香港首家持牌上市"
         },
         {
-          "metric": "註冊成本 CPR",
-          "value": "$98 → $36",
-          "note": "降幅 63%"
+          "metric": "保險覆蓋",
+          "value": "最高 10 億美金",
+          "note": "機構級託管 · 合規保障"
         }
       ]
     },
     "en": {
       "tag": "Brand visual",
-      "title": "OSL brand identity upgrade",
-      "summary": "Led HK Global omnichannel brand identity and the App Store CPP visual system upgrade.",
-      "challenge": "As Hong Kong's first licensed listed digital asset platform, OSL needed a professional, trustworthy visual language in a heavily regulated market.",
-      "role": "Led the brand visual system and omnichannel asset output, owning visual standards, the App Store CPP upgrade, ",
-      "learnings": "In regulated fintech, trust and conversion are not in conflict.",
+      "title": "HKEX listing · Brand key visual",
+      "summary": "Key visual for Hong Kong's first licensed, listed digital asset platform — a silver card with BTC / ETH coins conveying licensing, compliance and institutional custody.",
+      "challenge": "As Hong Kong's first licensed, listed digital asset platform, the listing key visual had to make licensing, compliance and institutional custody feel trustworthy in a heavily regulated market.",
+      "role": "Owned OSL HK Global brand visuals, delivering the 3D execution and simplified/traditional Chinese versions of the listing key visual.",
+      "learnings": "Licensing and compliance credentials are the strongest visual asset a listing key visual can carry.",
       "process": [
-        "Defined three core messages: licensing, institutional custody, low fees",
-        "Built a scalable 3D visual system around silver cards and physical coins",
-        "Unified type, color and layout across app, social and events",
-        "Delivered simplified/traditional/English variants"
+        "Silver card as the core brand symbol, paired with 3D BTC / ETH coins to signal digital assets",
+        "HKEX 863.HK and up to US$1B insurance coverage placed as the main message",
+        "Dark backdrop with a metallic silver finish to convey licensing and institutional custody",
+        "Simplified and traditional Chinese versions for the Hong Kong audience"
       ],
       "results": [
         {
-          "metric": "CTR uplift",
-          "value": "0.83% → 4.6%",
-          "note": "+454%"
+          "metric": "Stock code",
+          "value": "HKEX 863.HK",
+          "note": "Hong Kong's first licensed listing"
         },
         {
-          "metric": "Cost per registration",
-          "value": "$98 → $36",
-          "note": "-63%"
+          "metric": "Insurance coverage",
+          "value": "Up to US$1B",
+          "note": "Institutional custody · compliance"
         }
       ]
     },
     "ja": {
       "tag": "ブランドビジュアル",
-      "title": "OSL ブランドアイデンティティのアップグレード",
-      "summary": "HK Global の全チャネルブランドとアプリストアCPPを刷新。",
-      "challenge": "香港初のライセンス上場デジタル資産プラットフォームとして、規制の厳しい市場で信頼できる視覚言語が必要でした。",
-      "role": "ブランド視覚体系と全チャネル素材を主導し、規格・アプリストアCPP・テンプレート構築を担当。",
-      "learnings": "規制産業では、信頼と転換は両立する。",
+      "title": "香港初のライセンス上場 · メインビジュアル",
+      "summary": "香港初のライセンス上場デジタル資産プラットフォームのメインビジュアル。銀カードと BTC / ETH コインでライセンス、コンプライアンス、機関級カストディを表現。",
+      "challenge": "香港初のライセンス上場デジタル資産プラットフォームとして、上場ビジュアルは厳しい規制のなかで「ライセンス・コンプライアンス・機関級カストディ」の信頼感を伝える必要がありました。",
+      "role": "OSL HK Global のブランドビジュアルを担当し、上場メインビジュアルの 3D 制作と簡体字・繁体字版を担当。",
+      "learnings": "ライセンスとコンプライアンスの実績そのものが、上場ビジュアル最強の視覚要素になります。",
       "process": [
-        "ライセンス・機関級保管・低手数料의3つの訴求を整理",
-        "銀カードと硬貨で拡張可能な3D視覚体系を構築",
-        "書体・色彩・組版を統一し全触点に適応",
-        "簡体/繁体/英語の多言語版を出力"
+        "銀カードをブランドの核となる記号に、BTC / ETH の立体コインでデジタル資産を示す",
+        "HKEX 863.HK と最大10億米ドルの保険補償をレイアウトの主情報に置く",
+        "暗い背景と金属質のシルバーでライセンスと機関級カストディの信頼感を表現",
+        "簡体字版・繁体字版を制作し、香港の中国語圏に対応"
       ],
       "results": [
         {
-          "metric": "CTR 向上",
-          "value": "0.83% → 4.6%",
-          "note": "+454%"
+          "metric": "上場コード",
+          "value": "HKEX 863.HK",
+          "note": "香港初のライセンス上場"
         },
         {
-          "metric": "登録単価 CPR",
-          "value": "$98 → $36",
-          "note": "63%減"
+          "metric": "保険補償",
+          "value": "最大10億米ドル",
+          "note": "機関級カストディ・コンプライアンス"
         }
       ]
     },
     "es": {
       "tag": "Identidad visual",
-      "title": "Mejora de identidad de marca OSL",
-      "summary": "Lideró la identidad omnicanal de HK Global y la mejora visual CPP de la App Store.",
-      "challenge": "Como primera plataforma de activos digitales cotizada y licenciada de Hong Kong, OSL necesitaba un lenguaje visual profesional y confiable en un mercado regulado.",
-      "role": "Dirigió el sistema visual de marca y la producción omnicanal, con estándares, CPP de la App Store y biblioteca de plantillas.",
-      "learnings": "En fintech regulado, confianza y conversión no compiten: la profesionalidad visual es un activo de conversión.",
+      "title": "Listado en HKEX · Visual principal",
+      "summary": "Visual principal de la primera plataforma de activos digitales con licencia y cotizada de Hong Kong: tarjeta plateada y monedas BTC / ETH para transmitir licencia, cumplimiento y custodia institucional.",
+      "challenge": "Como primera plataforma de activos digitales con licencia y cotizada de Hong Kong, el visual del listado debía transmitir licencia, cumplimiento y custodia institucional en un mercado muy regulado.",
+      "role": "Responsable de la identidad visual de OSL HK Global, con la ejecución 3D y las versiones en chino simplificado y tradicional del visual principal.",
+      "learnings": "Las credenciales de licencia y cumplimiento son el mayor activo visual de un visual de listado.",
       "process": [
-        "Definió tres mensajes: licencia, custodia institucional, bajas comisiones",
-        "Construyó un sistema 3D escalable con tarjetas y monedas",
-        "Unificó tipografía, color y diseño en todos los canales",
-        "Entregó versiones simplificada, tradicional e inglesa"
+        "La tarjeta plateada como símbolo central de marca, con monedas 3D BTC / ETH para señalar los activos digitales",
+        "HKEX 863.HK y hasta US$1.000 M de cobertura de seguro como mensaje principal",
+        "Fondo oscuro y acabado metálico para reforzar licencia y custodia institucional",
+        "Versiones en chino simplificado y tradicional para el público de Hong Kong"
       ],
       "results": [
         {
-          "metric": "Aumento de CTR",
-          "value": "0,83 % → 4,6 %",
-          "note": "+454 %"
+          "metric": "Código bursátil",
+          "value": "HKEX 863.HK",
+          "note": "Primera cotización con licencia de Hong Kong"
         },
         {
-          "metric": "Coste por registro",
-          "value": "98 → 36 USD",
-          "note": "-63 %"
+          "metric": "Cobertura de seguro",
+          "value": "Hasta US$1.000 M",
+          "note": "Custodia institucional · cumplimiento"
         }
       ]
     }
@@ -516,102 +516,102 @@ window.I18N.projects = {
   },
   "06": {
     "tw": {
-      "tag": "3D 視覺",
-      "title": "TFSA 投資 · 3D 卡片系列",
-      "summary": "把 TFSA 帳戶與現金獎勵，做成有觸感的 3D 卡片與禮盒。",
-      "challenge": "加拿大市場的 TFSA 稅務概念對新用戶門檻高，需要用視覺快速降低理解成本。",
-      "role": "負責 3D 視覺概念、渲染與真人影片素材的視覺統籌。",
-      "learnings": "金融產品的教育成本，可以用具象的 3D 物件大幅降低。",
+      "tag": "視頻廣告",
+      "title": "TFSA 投資 · 真人視頻與卡片廣告",
+      "summary": "用真人持現金的場景和手機裡的 TFSA 卡片，把 TFSA 投資獎勵講得直觀。",
+      "challenge": "加拿大市場的 TFSA 免稅帳戶概念對新用戶有理解門檻，需要用真實現金場景和手機卡片降低理解成本。",
+      "role": "負責 TFSA 投放素材的視覺統籌，包含真人視頻與卡片廣告。",
+      "learnings": "真人場景建立信任，卡片講清利益點，組合起來比單一形式更完整。",
       "process": [
-        "以立體 TFSA 卡片與金幣作為核心視覺錨點",
-        "疊加 Contribute 100 Get 50 等具體利益點",
-        "輸出真人影片與靜態素材的組合投放包"
+        "用真人手持現金的場景，把「投資有回報」講成看得見的畫面",
+        "在手機介面裡展示 TFSA 卡片與現金獎勵利益點",
+        "輸出真人視頻 + 3 張卡片素材的組合投放包"
       ],
       "results": [
         {
-          "metric": "卡系列",
-          "value": "3 張成體系",
-          "note": "卡片/禮盒/現金券"
+          "metric": "素材組合",
+          "value": "1 條視頻 + 3 張卡片",
+          "note": "視頻與靜態配套"
         },
         {
           "metric": "市場適配",
-          "value": "加拿大在地化",
-          "note": "稅務概念可視化"
+          "value": "加拿大本地化",
+          "note": "TFSA 免稅帳戶概念可視化"
         }
       ]
     },
     "en": {
-      "tag": "3D visual",
-      "title": "TFSA investing · 3D card series",
-      "summary": "Making TFSA accounts and cash rewards tangible with 3D cards.",
-      "challenge": "The TFSA tax concept has a high learning curve for new Canadian users; visuals need to lower that cost fast.",
-      "role": "Owned 3D visual concept, rendering and visual direction of live-action footage.",
-      "learnings": "Financial education cost can be dramatically reduced with tangible 3D objects.",
+      "tag": "Video ads",
+      "title": "TFSA campaign · Live action & cards",
+      "summary": "Live-action cash scenes paired with TFSA cards inside the phone UI make the TFSA rewards easy to grasp.",
+      "challenge": "Canada's tax-free TFSA account is a threshold concept for new users; live cash scenes and phone cards lower the cost of understanding.",
+      "role": "Led visual production for TFSA ad assets, covering the live-action video and card ads.",
+      "learnings": "Live action builds trust, cards explain the benefit; together they beat either format alone.",
       "process": [
-        "Used 3D TFSA cards and coins as core visual anchors",
-        "Layered concrete offers like Contribute 100 Get 50",
-        "Delivered combined live-action and static ad packs"
+        "Live-action scenes of a person holding cash turn 'investing pays off' into a visible image",
+        "TFSA cards and cash-reward benefits shown inside the phone UI",
+        "Delivered one live-action video plus three card assets as a campaign pack"
       ],
       "results": [
         {
-          "metric": "Card series",
-          "value": "3 cohesive pieces",
-          "note": "Cards/gifts/vouchers"
+          "metric": "Asset mix",
+          "value": "1 video + 3 cards",
+          "note": "Video with static support"
         },
         {
           "metric": "Market fit",
-          "value": "Canada localized",
-          "note": "Tax concept visualized"
+          "value": "Localised for Canada",
+          "note": "TFSA tax-free concept visualised"
         }
       ]
     },
     "ja": {
-      "tag": "3Dビジュアル",
-      "title": "TFSA投資・3Dカードシリーズ",
-      "summary": "TFSA口座と現金報酬を手触りのある3Dカードとギフトに。",
-      "challenge": "カナダ市場のTFSA税制は新規ユーザーには敷居が高く、視覚で理解コストを下げる必要があります。",
-      "role": "3D視覚概念、レンダリング、実写映像の視覚統括を担当。",
-      "learnings": "金融商品の教育コストは、具体的な3Dオブジェクトで大幅に下げられます。",
+      "tag": "動画広告",
+      "title": "TFSA 投資 · 実写動画とカード広告",
+      "summary": "現金を手にする実写シーンとスマホ内の TFSA カードで、TFSA の投資特典を直感的に伝える。",
+      "challenge": "カナダの TFSA 非課税口座は新しいユーザーにとって理解のハードルが高く、実写の現金シーンとスマホカードで理解コストを下げる必要がありました。",
+      "role": "TFSA 広告素材のビジュアル統括として、実写動画とカード広告を担当。",
+      "learnings": "実写は信頼をつくり、カードは特典を伝える。組み合わせが単一形式より強い。",
       "process": [
-        "立体TFSAカードと硬貨を核心視覚に設定",
-        "Contribute 100 Get 50などの利益を重ねて配置",
-        "実写映像と静画の組み合わせ広告パックを出力"
+        "現金を手にする実写シーンで「投資のリターン」を目に見える形に",
+        "スマホ UI の中で TFSA カードと現金特典を提示",
+        "実写動画 1 本＋カード素材 3 枚の広告パッケージを納品"
       ],
       "results": [
         {
-          "metric": "カードシリーズ",
-          "value": "3枚の体系",
-          "note": "カード/ギフト/券"
+          "metric": "素材構成",
+          "value": "動画 1 本＋カード 3 枚",
+          "note": "動画と静止画の組み合わせ"
         },
         {
-          "metric": "市場適応",
-          "value": "カナダ現地化",
-          "note": "税制を可視化"
+          "metric": "市場適合",
+          "value": "カナダ向けにローカライズ",
+          "note": "TFSA 非課税口座を可視化"
         }
       ]
     },
     "es": {
-      "tag": "Visual 3D",
-      "title": "Inversión TFSA · Serie de tarjetas 3D",
-      "summary": "Hacer tangibles las cuentas TFSA y las recompensas con tarjetas 3D.",
-      "challenge": "El concepto fiscal TFSA tiene una curva alta para nuevos usuarios en Canadá; el visual debe reducirla rápido.",
-      "role": "Dirigió el concepto 3D, renderizado y dirección visual de material de acción real.",
-      "learnings": "El coste educativo de los productos financieros baja mucho con objetos 3D tangibles.",
+      "tag": "Anuncios de vídeo",
+      "title": "Campaña TFSA · Vídeo real y tarjetas",
+      "summary": "Escenas reales con dinero en efectivo y las tarjetas TFSA en el móvil hacen tangible la recompensa de invertir en TFSA.",
+      "challenge": "La cuenta TFSA libre de impuestos de Canadá tiene una gran barrera de comprensión para nuevos usuarios; escenas reales con efectivo y tarjetas en el móvil reducen ese costo.",
+      "role": "Responsable de la dirección visual de los materiales de campaña TFSA, con el vídeo real y los anuncios de tarjetas.",
+      "learnings": "El vídeo real genera confianza y las tarjetas explican el beneficio; juntos superan a un solo formato.",
       "process": [
-        "Usó tarjetas TFSA 3D y monedas como anclas visuales",
-        "Añadió ofertas concretas como Contribute 100 Get 50",
-        "Entregó paquetes combinados de vídeo real y estáticos"
+        "Escenas reales con dinero en efectivo convierten 'invertir da recompensa' en una imagen visible",
+        "Tarjetas TFSA y beneficios en efectivo presentados dentro de la interfaz del móvil",
+        "Entrega de un vídeo real y tres piezas de tarjetas como paquete de campaña"
       ],
       "results": [
         {
-          "metric": "Serie",
-          "value": "3 piezas",
-          "note": "Tarjetas/regalos/vales"
+          "metric": "Mezcla de piezas",
+          "value": "1 vídeo + 3 tarjetas",
+          "note": "Vídeo con apoyo estático"
         },
         {
-          "metric": "Mercado",
-          "value": "Canadá localizado",
-          "note": "Impuestos visualizados"
+          "metric": "Adaptación de mercado",
+          "value": "Localizado para Canadá",
+          "note": "Concepto TFSA visualizado"
         }
       ]
     }
@@ -1249,7 +1249,7 @@ window.I18N.projects = {
         },
         {
           "metric": "多語言",
-          "value": "簡/繁/英",
+          "value": "中 / 英",
           "note": "跨市場適配"
         }
       ]
@@ -1274,7 +1274,7 @@ window.I18N.projects = {
         },
         {
           "metric": "Languages",
-          "value": "CN/TC/EN",
+          "value": "Chinese / English",
           "note": "Cross-market"
         }
       ]
@@ -1299,7 +1299,7 @@ window.I18N.projects = {
         },
         {
           "metric": "多言語",
-          "value": "簡/繁/英",
+          "value": "中国語 / 英語",
           "note": "市場適応"
         }
       ]
@@ -1324,7 +1324,7 @@ window.I18N.projects = {
         },
         {
           "metric": "Idiomas",
-          "value": "CN/TC/EN",
+          "value": "Chino / Inglés",
           "note": "Multimercado"
         }
       ]

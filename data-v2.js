@@ -109,8 +109,8 @@ window.PORTFOLIO_DATA = {
       "year": "2026",
       "tag": "品牌视觉",
       "client": "OSL 集团 / HONG KONG",
-      "en": "BRAND IDENTITY SYSTEM",
-      "title": "OSL 品牌视觉体系升级",
+      "en": "HKEX LISTING · BRAND KV",
+      "title": "香港首家持牌上市 · 平台主视觉",
       "date": "2026.06",
       "size": "wide",
       "cover": "assets/real/osl/osl-01.webp",
@@ -120,29 +120,29 @@ window.PORTFOLIO_DATA = {
         "assets/real/osl/osl-12.webp"
       ],
       "video": "",
-      "summary": "统筹 HK Global 市场全渠道品牌视觉，主导应用商店简介页视觉体系升级。",
+      "summary": "香港首家持牌上市数字资产服务平台的主视觉，以银卡与 BTC / ETH 币传达持牌、合规与机构级托管。",
       "case": {
-        "challenge": "OSL 作为香港首家持牌上市数字资产平台，需要在强监管、高信任门槛的市场里，建立品牌视觉语言。",
-        "role": "主导品牌视觉体系搭建与全渠道物料输出，负责视觉标准制定、应用商店简介页视觉升级。",
+        "challenge": "香港首家持牌上市的数字资产平台，上市主视觉要在强监管语境里讲清「持牌、合规、机构级托管」的信任感。",
+        "role": "负责 OSL HK Global 品牌视觉输出，完成上市主视觉的 3D 视觉执行与简繁双语版本。",
         "process": [
-          "梳理品牌核心信息：持牌合规、机构级托管、低费率三大卖点",
-          "以银卡与实体币种作为视觉锚点，建立可延展的 3D 视觉体系",
-          "统一字体、色彩与版式规范，适配应用商店、社交、活动多触点",
-          "输出多语言版本（简 / 繁 / 英），保证跨市场一致性"
+          "以银卡作为品牌核心符号，搭配 BTC / ETH 立体币点明数字资产属性",
+          "把 HKEX 863.HK 与最高 10 亿美金保险覆盖做成版面主体信息",
+          "深色背景配银灰金属质感，突出持牌与机构级托管的稳重感",
+          "输出简体与繁体版本，覆盖香港本地中文语境"
         ],
         "results": [
           {
-            "metric": "CTR 提升",
-            "value": "0.83% → 4.6%",
-            "note": "+454%"
+            "metric": "上市代码",
+            "value": "HKEX 863.HK",
+            "note": "香港首家持牌上市"
           },
           {
-            "metric": "注册成本 CPR",
-            "value": "$98 → $36",
-            "note": "降幅 63%"
+            "metric": "保险覆盖",
+            "value": "最高 10 亿美金",
+            "note": "机构级托管 · 合规保障"
           }
         ],
-        "learnings": "强监管行业的增长设计，信任感与转化率并不冲突。"
+        "learnings": "持牌与合规资质本身，就是上市主视觉最有力的画面元素。"
       }
     },
     {
@@ -318,12 +318,12 @@ window.PORTFOLIO_DATA = {
     {
       "id": "moo-tfsa",
       "frame": "06",
-      "cat": "3d",
+      "cat": "video",
       "year": "2026",
-      "tag": "3D 视觉",
+      "tag": "视频广告",
       "client": "moomoo / TFSA CAMPAIGN",
       "en": "TFSA INVESTMENT CREATIVE",
-      "title": "TFSA 投资 · 3D 卡片系列",
+      "title": "TFSA 投资 · 真人视频与卡片广告",
       "date": "2026.06",
       "size": "half",
       "cover": "assets/real/moomoo/moo-02.webp",
@@ -333,28 +333,28 @@ window.PORTFOLIO_DATA = {
         "assets/real/moomoo/moo-07.webp"
       ],
       "video": "assets/real/video/moo-tfsa-live.mp4",
-      "summary": "把 TFSA 账户与现金奖励，做成有触感的 3D 卡片与礼盒。",
+      "summary": "用真人持现金的场景和手机里的 TFSA 卡片，把 TFSA 投资奖励讲得直观。",
       "case": {
-        "challenge": "加拿大市场的 TFSA 税务概念对新用户门槛高，需要用视觉快速降低理解成本。",
-        "role": "负责 3D 视觉概念、渲染与真人视频素材的视觉统筹。",
+        "challenge": "加拿大市场的 TFSA 免税账户概念对新用户有理解门槛，需要用真实现金场景和手机卡片降低理解成本。",
+        "role": "负责 TFSA 投放素材的视觉统筹，包含真人视频与卡片广告。",
         "process": [
-          "以立体 TFSA 卡片与金币作为核心视觉锚点",
-          "叠加 Contribute 100 Get 50 等具体利益点",
-          "输出真人视频与静态素材的组合投放包"
+          "用真人手持现金的场景，把「投资有回报」讲成看得见的画面",
+          "在手机界面里展示 TFSA 卡片与现金奖励利益点",
+          "输出真人视频 + 3 张卡片素材的组合投放包"
         ],
         "results": [
           {
-            "metric": "卡系列",
-            "value": "3 张成体系",
-            "note": "卡片/礼盒/现金券"
+            "metric": "素材组合",
+            "value": "1 条视频 + 3 张卡片",
+            "note": "视频与静态配套"
           },
           {
             "metric": "市场适配",
             "value": "加拿大本地化",
-            "note": "税务概念可视化"
+            "note": "TFSA 免税账户概念可视化"
           }
         ],
-        "learnings": "金融产品的教育成本，可以用具象的 3D 物件大幅降低。"
+        "learnings": "真人场景建立信任，卡片讲清利益点，组合起来比单一形式更完整。"
       }
     },
     {
@@ -646,7 +646,7 @@ window.PORTFOLIO_DATA = {
           },
           {
             "metric": "多语言",
-            "value": "简/繁/英",
+            "value": "中 / 英",
             "note": "跨市场适配"
           }
         ],
