@@ -212,54 +212,51 @@
     },{rootMargin:'120px'});
     $$('.cat-video-cell video').forEach(function(v){ gridObserver.observe(v); });
   }
+  /* 全部作品平铺：所有作品的图片/视频铺成一面连续墙，分类按钮直接过滤 */
+  function catToGroup(cat){
+    for(var i=0;i<GROUPS.length;i++){ if(GROUPS[i].cats.indexOf(cat)>=0) return GROUPS[i].key; }
+    return cat||'';
+  }
+  function addCell(wall, html, gk, p, isVideo){
+    var cell=document.createElement('figure');
+    cell.className='cat-cell'+(isVideo?' cat-video-cell':'');
+    cell.dataset.group=gk;
+    cell.innerHTML=html;
+    cell.addEventListener('click',function(){ openCase(p); });
+    wall.appendChild(cell);
+  }
   function renderProjects(){
-    var grid=$('#projectsGrid'); grid.innerHTML='';
-    GROUPS.forEach(function(g){
-      var members=(D.projects||[]).filter(function(p){ return g.cats.indexOf(p.cat)>=0; });
-      var block=document.createElement('section');
-      block.className='cat-block'; block.dataset.group=g.key;
-      var head=document.createElement('div'); head.className='cat-block-head';
-      head.innerHTML='<span class="cat-no">'+g.n+' / 0'+GROUPS.length+'</span><h3>'+grpText(g)+'</h3><span class="cat-count">'+members.length+' '+(LANG==='zh'||LANG==='tw'?'件':'WORKS')+'</span>';
-      var wall=document.createElement('div'); wall.className='cat-wall';
-      if(!members.length){
-        wall.className='cat-wall cat-empty';
-        var emptyMap={zh:'暂无作品',tw:'暫無作品',en:'NO WORKS YET',ja:'作品は準備中',es:'SIN TRABAJOS'};
-        wall.textContent=emptyMap[LANG]||emptyMap.zh;
-        block.appendChild(head); block.appendChild(wall);
-        grid.appendChild(block);
-        return;
-      }
-      members.forEach(function(p){
-        var vids=VIDEO_SETS[p.frame]||(p.video?[p.video]:[]);
-        var posters=(p.images||[]).filter(function(im){ return im.indexOf('assets/real/video/')>=0 && /\.jpg$/.test(im); });
-        vids.forEach(function(vp,vi){
-          var cell=document.createElement('figure'); cell.className='cat-cell cat-video-cell';
-          var poster=posters[vi]||(p.images&&p.images[0])||p.cover||'';
-          cell.innerHTML='<video src="'+vp+'" muted loop playsinline preload="metadata" poster="'+poster+'"></video>'+
-            '<span class="video-badge">▶ VIDEO</span><figcaption>'+pt(p,'title')+'</figcaption>';
-          cell.addEventListener('click',function(){ openCase(p); });
-          wall.appendChild(cell);
-        });
-        // 有视频的作品只展示视频，不再铺静态图（避免把 AI 生成图误当成视频展示）
-        var imgs=vids.length ? [] : (p.images||[]).filter(function(im){ return !(im.indexOf('assets/real/video/')>=0 && /\.jpg$/.test(im)); });
-        if(!imgs.length && !vids.length) imgs=[p.cover];
-        imgs.forEach(function(im){
-          var cell=document.createElement('figure'); cell.className='cat-cell';
-          cell.innerHTML='<img src="'+im+'" alt="'+pt(p,'title')+'" loading="lazy"><figcaption>'+pt(p,'title')+'</figcaption>';
-          cell.addEventListener('click',function(){ openCase(p); });
-          wall.appendChild(cell);
-        });
+    var wall=$('#projectsGrid'); wall.innerHTML='';
+    (D.projects||[]).forEach(function(p){
+      var gk=catToGroup(p.cat);
+      var vids=VIDEO_SETS[p.frame]||(p.video?[p.video]:[]);
+      var posters=(p.images||[]).filter(function(im){ return im.indexOf('assets/real/video/')>=0 && /\.jpg$/.test(im); });
+      vids.forEach(function(vp,vi){
+        var poster=posters[vi]||(p.images&&p.images[0])||p.cover||'';
+        addCell(wall,'<video src="'+vp+'" muted loop playsinline preload="metadata" poster="'+poster+'"></video>'+
+          '<span class="video-badge">▶ VIDEO</span><figcaption>'+pt(p,'title')+'</figcaption>',gk,p,true);
       });
-      block.appendChild(head); block.appendChild(wall);
-      grid.appendChild(block);
+      var imgs=vids.length ? [] : (p.images||[]).filter(function(im){ return !(im.indexOf('assets/real/video/')>=0 && /\.jpg$/.test(im)); });
+      if(!imgs.length && !vids.length) imgs=[p.cover];
+      imgs.forEach(function(im){
+        addCell(wall,'<img src="'+im+'" alt="'+pt(p,'title')+'" loading="lazy"><figcaption>'+pt(p,'title')+'</figcaption>',gk,p,false);
+      });
     });
     watchGridVideos();
     applyFilter();
   }
   function applyFilter(){
-    var isAll=activeFilter==='all';
-    var sl=$('#selectedList'); if(sl) sl.style.display=isAll?'':'none';
-    $$('.cat-block').forEach(function(b){ b.classList.toggle('hidden', !isAll && b.dataset.group!==activeFilter); });
+    var isAll=activeFilter==='all', shown=0;
+    $$('.cat-cell').forEach(function(c){
+      var hide=!isAll && c.dataset.group!==activeFilter;
+      c.classList.toggle('hidden',hide);
+      if(!hide) shown++;
+    });
+    var note=$('#wallEmpty');
+    if(!note){ note=document.createElement('div'); note.id='wallEmpty'; note.className='cat-empty'; $('#projectsGrid').appendChild(note); }
+    var emptyMap={zh:'暂无作品',tw:'暫無作品',en:'NO WORKS YET',ja:'作品は準備中',es:'SIN TRABAJOS'};
+    if(!shown){ note.textContent=emptyMap[LANG]||emptyMap.zh; note.style.display=''; }
+    else note.style.display='none';
   }
 
   /* ---------- case panel ---------- */
@@ -320,7 +317,7 @@
   });
 
   function renderAll(){
-    applyStatic(); renderProfile(); initBgs(); renderSelected(); renderFilters(); renderProjects();
+    applyStatic(); renderProfile(); initBgs(); renderFilters(); renderProjects();
   }
   renderAll();
 

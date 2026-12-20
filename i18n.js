@@ -6,8 +6,8 @@ window.I18N = {
   langNames: { zh:'简体', tw:'繁體', en:'EN' },
 
   ui: {
-    skip:            { zh:'跳到精选作品', tw:'跳到精選作品', en:'Skip to selected work' },
-    navWork:         { zh:'精选作品', tw:'精選作品', en:'Work' },
+    skip:            { zh:'跳到作品', tw:'跳到作品', en:'Skip to work' },
+    navWork:         { zh:'作品', tw:'作品', en:'Work' },
     navSelected:     { zh:'精选', tw:'精選', en:'Selected' },
 
     factYears:       { zh:'年设计经验', tw:'年設計經驗', en:'Years of experience' },
@@ -19,7 +19,7 @@ window.I18N = {
     archiveShow:     { zh:'展开全部 14 个作品，按类型浏览', tw:'展開全部 14 個作品，按類型瀏覽', en:'Show all 14 projects, browse by type' },
     archiveHide:     { zh:'收起全部作品', tw:'收起全部作品', en:'Hide all projects' },
     navAbout:        { zh:'关于我', tw:'關於我', en:'About' },
-    navCapability:   { zh:'创作能力', tw:'創作能力', en:'Approach' },
+    navCapability:   { zh:'工作方式', tw:'工作方式', en:'Approach' },
     navContact:      { zh:'联系我', tw:'聯絡我', en:'Contact' },
     heroTopLine:     { zh:'列粤湘 · 海外金融科技增长设计师', tw:'列粵湘 · 海外金融科技增長設計師', en:'Kowton Lie · Overseas Fintech Growth Designer' },
     selectedPortfolio:{ zh:'SELECTED PORTFOLIO', tw:'精選作品集', en:'SELECTED PORTFOLIO' },
@@ -33,7 +33,7 @@ window.I18N = {
     scrollCue:       { zh:'向下浏览', tw:'向下瀏覽', en:'SCROLL DOWN' },
     backToWork:      { zh:'返回作品', tw:'返回作品', en:'Back to work' },
     playVideo:       { zh:'播放影片', tw:'播放影片', en:'Play video' },
-    browseWork:      { zh:'浏览精选作品', tw:'瀏覽精選作品', en:'Browse work' },
+    browseWork:      { zh:'浏览作品', tw:'瀏覽作品', en:'Browse work' },
     viewResume:      { zh:'查看简历', tw:'查看履歷', en:'View résumé' },
     replay:          { zh:'重播开场 ↗', tw:'重播開場 ↗', en:'Replay intro ↗' },
     switchBg:        { zh:'切换背景', tw:'切換背景', en:'Change background' },
@@ -56,9 +56,10 @@ window.I18N = {
     projects:        { zh:'PROJECTS', tw:'項目', en:'PROJECTS' },
     recent:          { zh:'RECENT EXPLORATIONS', tw:'近期探索', en:'RECENT EXPLORATIONS' },
     earlier:         { zh:'EARLIER CHAPTERS', tw:'早期篇章', en:'EARLIER CHAPTERS' },
-    workEnd:         { zh:'END OF SELECTED WORKS', tw:'精選作品結束', en:'END OF SELECTED WORKS' },    meetMe:          { zh:'认识镜头背后的我 ↗', tw:'認識鏡頭背後的我 ↗', en:'Meet the person behind the frame ↗' },
+    workEnd:         { zh:'END', tw:'END', en:'END' },
+    meetMe:          { zh:'关于我 ↗', tw:'關於我 ↗', en:'About ↗' },
 
-    aboutIndex:      { zh:'02 / THE PERSON BEHIND THE FRAMES', tw:'02 / 鏡頭背後的人', en:'02 / THE PERSON BEHIND THE FRAMES' },
+    aboutIndex:      { zh:'02 / 关于我', tw:'02 / 關於我', en:'02 / ABOUT' },
     aboutCurrentLabel:{ zh:'当前职位', tw:'目前職位', en:'Current role' },
     viewFullResume:  { zh:'查看完整简历 ↗', tw:'查看完整履歷 ↗', en:'View full résumé ↗' },
     contactMe:       { zh:'联系我 ↗', tw:'聯絡我 ↗', en:'Contact me ↗' },
@@ -66,16 +67,16 @@ window.I18N = {
 
     recognition:     { zh:'RECOGNITION / 荣誉', tw:'RECOGNITION / 榮譽', en:'RECOGNITION' },
 
-    capIndex:        { zh:'03 / A WAY OF WORKING', tw:'03 / 工作方式', en:'03 / A WAY OF WORKING' },
+    capIndex:        { zh:'03 / 工作方式', tw:'03 / 工作方式', en:'03 / APPROACH' },
 
     creativeAbility: { zh:'创作能力', tw:'創作能力', en:'Capabilities' },
     seeWork:         { zh:'SEE IT IN THE WORK ↗', tw:'作品中見 ↗', en:'SEE IT IN THE WORK ↗' },
 
-    contactIndex:    { zh:'04 / GET IN TOUCH', tw:'04 / 聯絡我', en:'04 / GET IN TOUCH' },
+    contactIndex:    { zh:'04 / 联系', tw:'04 / 聯絡', en:'04 / CONTACT' },
 
     zcool:           { zh:'站酷作品集 ↗', tw:'站酷作品集 ↗', en:'ZCOOL Portfolio ↗' },
     rights:          { zh:'© 2026 列粤湘 KOWTON LIE · ALL RIGHTS RESERVED', tw:'© 2026 列粵湘 KOWTON LIE · 版權所有', en:'© 2026 KOWTON LIE · ALL RIGHTS RESERVED' },
-    designed:        { zh:'DESIGNED WITH INTENT', tw:'用心設計', en:'DESIGNED WITH INTENT' },
+    designed:        { zh:'', tw:'', en:'' },
 
     /* featured */
     feat1Title:      { zh:'OSL 品牌视觉体系', tw:'OSL 品牌視覺體系', en:'OSL Brand Identity System' },

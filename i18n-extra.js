@@ -58,8 +58,8 @@
     projects:{ja:'PROJECTS',es:'PROYECTOS'},
     recent:{ja:'RECENT EXPLORATIONS',es:'EXPLORACIONES RECIENTES'},
     earlier:{ja:'EARLIER CHAPTERS',es:'ETAPAS ANTERIORES'},
-    workEnd:{ja:'END OF SELECTED WORKS',es:'FIN DE LOS TRABAJOS'},    meetMe:{ja:'レンズの向こうの私 ↗',es:'Conoce a la persona detrás de la cámara ↗'},
-    aboutIndex:{ja:'02 / THE PERSON BEHIND THE FRAMES',es:'02 / LA PERSONA DETRÁS DE LAS IMÁGENES'},
+    workEnd:{ja:'END',es:'END'},    meetMe:{ja:'私について ↗',es:'Sobre mí ↗'},
+    aboutIndex:{ja:'02 / 私について',es:'02 / SOBRE MÍ'},
     aboutCurrent:{ja:'OSL グループ · 海外フィンテックグロースデザイナー',es:'Grupo OSL · Diseñador de Crecimiento Fintech'},
     viewFullResume:{ja:'履歴書全文を見る ↗',es:'Ver currículum completo ↗'},
     contactMe:{ja:'お問い合わせ ↗',es:'Contáctame ↗'},
@@ -67,15 +67,15 @@
 
     recognition:{ja:'RECOGNITION / 受賞',es:'RECONOCIMIENTOS'},
 
-    capIndex:{ja:'03 / A WAY OF WORKING',es:'03 / MI FORMA DE TRABAJAR'},
+    capIndex:{ja:'03 / 仕事の進め方',es:'03 / MÉTODO'},
 
     creativeAbility:{ja:'制作スタイル',es:'Capacidades'},
     seeWork:{ja:'作品で見る ↗',es:'VER EN EL TRABAJO ↗'},
-    contactIndex:{ja:'04 / GET IN TOUCH',es:'04 / CONTACTO'},
+    contactIndex:{ja:'04 / 連絡',es:'04 / CONTACTO'},
 
     zcool:{ja:'站酷ポートフォリオ ↗',es:'Portafolio ZCOOL ↗'},
     rights:{ja:'© 2026 列粤湘 KOWTON LIE · ALL RIGHTS RESERVED',es:'© 2026 KOWTON LIE · TODOS LOS DERECHOS RESERVADOS'},
-    designed:{ja:'DESIGNED WITH INTENT',es:'DISEÑADO CON INTENCIÓN'},
+    designed:{ja:'',es:''},
     feat1Title:{ja:'OSL ブランドアイデンティティ',es:'Sistema de Identidad OSL'},
     feat1Desc:{ja:'フル制作から継続的な協業まで',es:'De la producción completa a la colaboración continua'},
     feat2Title:{ja:'富途 moomoo グロースクリエイティブ',es:'Creativos de Crecimiento Futu moomoo'},
