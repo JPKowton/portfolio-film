@@ -322,6 +322,8 @@
 
   var nav=$('#nav');
   var toolbar=$('.work-toolbar');
+  function syncNavH(){ document.documentElement.style.setProperty('--nav-h', nav.getBoundingClientRect().height+'px'); }
+  syncNavH(); window.addEventListener('resize', syncNavH, {passive:true});
   window.addEventListener('scroll',function(){
     nav.classList.toggle('scrolled',window.scrollY>40);
     if(toolbar){
