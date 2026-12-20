@@ -193,8 +193,7 @@
     '06':['assets/real/video/moo-tfsa-live.mp4'],
     '08':['assets/real/video/moo-s100.mp4'],
     '09':['assets/real/video/moo-gemini.mp4'],
-    '10':['assets/real/video/moo-smartcash.mp4'],
-    '14':['assets/real/video/moo-tfsa-live.mp4','assets/real/video/moo-smartcash.mp4','assets/real/video/moo-s100.mp4','assets/real/video/moo-gemini.mp4']
+    '10':['assets/real/video/moo-smartcash.mp4']
   };
   var gridObserver=null;
   function watchGridVideos(){

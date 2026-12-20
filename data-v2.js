@@ -1,4 +1,4 @@
-/* 作品集数据 v2 —— 由真实素材生成，14 个深度案例 */
+/* 作品集数据 v2 —— 由真实素材生成，13 个深度案例 */
 window.PORTFOLIO_DATA = {
   "meta": {
     "version": "2.0",
@@ -117,8 +117,7 @@ window.PORTFOLIO_DATA = {
       "images": [
         "assets/real/osl/osl-01.webp",
         "assets/real/osl/osl-02.webp",
-        "assets/real/osl/osl-12.webp",
-        "assets/real/osl/osl-19.webp"
+        "assets/real/osl/osl-12.webp"
       ],
       "video": "",
       "summary": "统筹 HK Global 市场全渠道品牌视觉，主导应用商店简介页视觉体系升级。",
@@ -160,8 +159,7 @@ window.PORTFOLIO_DATA = {
       "cover": "assets/real/osl/osl-03.webp",
       "images": [
         "assets/real/osl/osl-03.webp",
-        "assets/real/osl/osl-06.webp",
-        "assets/real/osl/osl-24.webp"
+        "assets/real/osl/osl-06.webp"
       ],
       "video": "",
       "summary": "把「0 交易费用」这个抽象卖点，转化为一眼可懂的视觉符号。",
@@ -653,50 +651,6 @@ window.PORTFOLIO_DATA = {
           }
         ],
         "learnings": "信任可以通过语境借用来建立，把品牌放进权威环境里。"
-      }
-    },
-    {
-      "id": "moo-growth-film",
-      "frame": "14",
-      "cat": "video",
-      "year": "2025",
-      "tag": "视频广告",
-      "client": "moomoo / GROWTH ADS",
-      "en": "GROWTH AD FILMS",
-      "title": "增长广告 · 竖屏影片合集",
-      "date": "2025.09",
-      "size": "wide",
-      "cover": "assets/real/video/moo-tfsa-live.jpg",
-      "images": [
-        "assets/real/video/moo-tfsa-live.jpg",
-        "assets/real/video/moo-smartcash.jpg",
-        "assets/real/video/moo-s100.jpg",
-        "assets/real/video/moo-gemini.jpg"
-      ],
-      "video": "assets/real/video/moo-tfsa-live.mp4",
-      "summary": "一组面向海外市场的竖屏增长影片，覆盖真人、3D 与 AI 多种形式。",
-      "case": {
-        "challenge": "海外投放需要高频、多形式的视频素材，单一制作方式无法覆盖全部需求。",
-        "role": "负责视频创意、素材统筹与多形式混合制作。",
-        "process": [
-          "真人视频建立真实感与信任",
-          "3D 动画讲清功能与利益点",
-          "AI 生成内容快速补充风格变体",
-          "统一前三秒钩子与结尾 CTA 结构"
-        ],
-        "results": [
-          {
-            "metric": "视频形式",
-            "value": "3 种混合",
-            "note": "真人/3D/AI"
-          },
-          {
-            "metric": "投放适配",
-            "value": "竖屏 9:16",
-            "note": "信息流优化"
-          }
-        ],
-        "learnings": "增长视频的核心不是单一形式，而是同一套卖点、多种表达的量产能力。"
       }
     }
   ],
