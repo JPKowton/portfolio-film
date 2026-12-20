@@ -7,14 +7,15 @@
   var I = window.I18N || {ui:{},projects:{},extra:{}};
   var $ = function(s,r){ return (r||document).querySelector(s); };
   var $$ = function(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
-  var LANG = localStorage.getItem('pf_lang') || 'zh';
-  if(!I.ui[LANG]) LANG='zh';
+  var LANG = localStorage.getItem('pf_lang') || 'tw';
+  if(!I.ui[LANG] || LANG==='zh') LANG='tw';
+  try{ localStorage.setItem('pf_lang', LANG); }catch(e){}
 
   function setText(el,v){ if(el && v!=null) el.textContent=v; }
   function ui(key){ var e=I.ui[key]; return e ? (e[LANG]!=null?e[LANG]:(e.zh||'')) : ''; }
   function applyStatic(){
     $$('[data-i18n]').forEach(function(el){ var v=ui(el.dataset.i18n); if(v) el.innerHTML=v.replace(/\n/g,'<br>'); });
-    document.documentElement.lang = LANG==='zh'?'zh-CN':(LANG==='tw'?'zh-TW':(LANG==='ja'?'ja':'es'));
+    document.documentElement.lang = LANG==='tw'?'zh-Hant':(LANG==='en'?'en':(LANG==='ja'?'ja':(LANG==='es'?'es':'zh-Hant')));
     $$('#langSwitch button').forEach(function(b){ b.classList.toggle('on', b.dataset.lang===LANG); });
   }
   function pt(p, field){
@@ -271,23 +272,23 @@
     h+='<div class="case-hero"><img src="'+p.cover+'" alt="'+p.title+'"></div>';
     h+='<div class="case-body"><div class="case-meta"><span class="badge">'+pt(p,'tag')+'</span><span>'+p.client+'</span>'+
        '<span>'+p.en+'</span></div><h2>'+pt(p,'title')+'</h2><p class="case-summary">'+caseText(p,'summary')+'</p>';
-    h+='<div class="case-section"><h4>CHALLENGE / 挑战</h4><p>'+caseText(p,'challenge')+'</p></div>';
-    h+='<div class="case-section"><h4>ROLE / 角色</h4><p>'+caseText(p,'role')+'</p></div>';
-    h+='<div class="case-section"><h4>PROCESS / 过程</h4><ol class="case-process">';
+    h+='<div class="case-section"><h4>'+ui('caseChallenge')+'</h4><p>'+caseText(p,'challenge')+'</p></div>';
+    h+='<div class="case-section"><h4>'+ui('caseRole')+'</h4><p>'+caseText(p,'role')+'</p></div>';
+    h+='<div class="case-section"><h4>'+ui('caseProcess')+'</h4><ol class="case-process">';
     (p.case.process||[]).forEach(function(_,i){ h+='<li>'+caseText(p,'process',i)+'</li>'; });
     h+='</ol></div>';
     h+='<div class="case-gallery">';
     (p.images||[]).forEach(function(im){ h+='<img src="'+im+'" alt="'+p.title+'" loading="lazy">'; });
     h+='</div>';
     if(p.video){ h+='<div class="case-video"><button class="case-play" data-video="'+p.video+'">▶ '+ui('playVideo')+'</button></div>'; }
-    h+='<div class="case-section"><h4>RESULTS / 结果</h4><div class="case-results">';
+    h+='<div class="case-section"><h4>'+ui('caseResults')+'</h4><div class="case-results">';
     (p.case.results||[]).forEach(function(_,i){
       var r=caseText(p,'results',i)||{};
       h+='<div class="res"><div class="res-m">'+(r.metric||'')+'</div><div class="res-v">'+(r.value||'')+'</div><div class="res-n">'+(r.note||'')+'</div></div>';
     });
     h+='</div></div>';
     var learn=caseText(p,'learnings');
-    if(learn){ h+='<div class="case-section"><h4>LEARNINGS / 收获</h4><p>'+learn+'</p></div>'; }
+    if(learn){ h+='<div class="case-section"><h4>'+ui('caseLearnings')+'</h4><p>'+learn+'</p></div>'; }
     h+='</div>';
     caseScroll.innerHTML=h;
     caseScroll.scrollTop=0;
