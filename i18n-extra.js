@@ -12,14 +12,12 @@
     skip:{ja:'作品へスキップ',es:'Saltar a los proyectos'},
     navWork:{ja:'作品',es:'Trabajos'},
     navSelected:{ja:'選定',es:'Destacados'},
-    heroStatement:{ja:'ブランドの要求を、記憶に残り测定できる映像にする。',es:'Convierto necesidades de marca en trabajo memorable y medible.'},
+
     factYears:{ja:'年の設計経験',es:'Años de experiencia'},
     factCtr:{ja:'CTR 向上',es:'Mejora de CTR'},
     factTime:{ja:'納期短縮',es:'Reducción de plazos'},
     selectedIndex:{ja:'01 / 選定作品',es:'01 / TRABAJOS DESTACADOS'},
-    selectedTitle1:{ja:'5つのプロジェクト、',es:'Cinco proyectos,'},
-    selectedTitle2:{ja:'一つのWorking。',es:'Una forma de trabajar.'},
-    selectedLead:{ja:'ブランド体系から成長広告まで、各案件は課題から始まり測定可能な結果で終わる。',es:'De sistemas de marca a campañas: cada proyecto parte de un problema y termina en un resultado medible.'},
+
     viewCase:{ja:'事例を見る',es:'Ver caso' },
     archiveShow:{ja:'全14作品を展開して種類別に見る',es:'Ver los 14 proyectos por tipo' },
     archiveHide:{ja:'全作品を閉じる',es:'Ocultar todos los proyectos' },
@@ -66,19 +64,15 @@
     viewFullResume:{ja:'履歴書全文を見る ↗',es:'Ver currículum completo ↗'},
     contactMe:{ja:'お問い合わせ ↗',es:'Contáctame ↗'},
     experience:{ja:'EXPERIENCE / 経験',es:'EXPERIENCIA'},
-    experienceTitle:{ja:'アイデアは、現場で育つ。',es:'Las ideas crecen en el set.'},
+
     recognition:{ja:'RECOGNITION / 受賞',es:'RECONOCIMIENTOS'},
-    recognitionTitle:{ja:'認められた方法論。',es:'Métodos que se reconocen.'},
+
     capIndex:{ja:'03 / A WAY OF WORKING',es:'03 / MI FORMA DE TRABAJAR'},
-    capTitle1:{ja:'アイデアから、',es:'De una idea'},
-    capTitle2:{ja:'最後の一フレームまで。',es:'al último fotograma.'},
-    capIntro1:{ja:'創造的な判断、映像表現、商業的な実行。',es:'Juicio creativo, expresión visual y ejecución comercial.'},
-    capIntro2:{ja:'具体的な作品の中に、私の仕事の仕方がある。',es:'Mi forma de trabajar, visible en el trabajo.'},
+
     creativeAbility:{ja:'制作スタイル',es:'Capacidades'},
     seeWork:{ja:'作品で見る ↗',es:'VER EN EL TRABAJO ↗'},
     contactIndex:{ja:'04 / GET IN TOUCH',es:'04 / CONTACTO'},
-    contactTitle1:{ja:'次は、',es:'Ahora,'},
-    contactTitle2:{ja:'一緒に創ろう。',es:'creemos juntos.'},
+
     zcool:{ja:'站酷ポートフォリオ ↗',es:'Portafolio ZCOOL ↗'},
     rights:{ja:'© 2026 列粤湘 KOWTON LIE · ALL RIGHTS RESERVED',es:'© 2026 KOWTON LIE · TODOS LOS DERECHOS RESERVADOS'},
     designed:{ja:'DESIGNED WITH INTENT',es:'DISEÑADO CON INTENCIÓN'},

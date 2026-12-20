@@ -9,14 +9,12 @@ window.I18N = {
     skip:            { zh:'跳到精选作品', tw:'跳到精選作品', en:'Skip to selected work' },
     navWork:         { zh:'精选作品', tw:'精選作品', en:'Work' },
     navSelected:     { zh:'精选', tw:'精選', en:'Selected' },
-    heroStatement:   { zh:'我把品牌诉求，做成能被记住、也能被衡量的画面。', tw:'我把品牌訴求，做成能被記住、也能被衡量的畫面。', en:'I turn brand needs into work that is remembered and measured.' },
+
     factYears:       { zh:'年设计经验', tw:'年設計經驗', en:'Years of experience' },
     factCtr:         { zh:'CTR 提升', tw:'CTR 提升', en:'CTR uplift' },
     factTime:        { zh:'交付周期缩短', tw:'交付週期縮短', en:'Delivery time cut' },
     selectedIndex:   { zh:'01 / SELECTED WORK', tw:'01 / 精選作品', en:'01 / SELECTED WORK' },
-    selectedTitle1:  { zh:'五个项目，', tw:'五個項目，', en:'Five projects,' },
-    selectedTitle2:  { zh:'看懂我的工作。', tw:'看懂我的工作。', en:'One way of working.' },
-    selectedLead:    { zh:'从品牌体系到增长投放，每个项目都从一个问题出发，以可衡量的结果收尾。', tw:'從品牌體系到增長投放，每個項目都從一個問題出發，以可衡量的結果收尾。', en:'From brand systems to growth campaigns, each starts with a problem and ends with a measurable result.' },
+
     viewCase:        { zh:'查看案例', tw:'查看案例', en:'View case' },
     archiveShow:     { zh:'展开全部 14 个作品，按类型浏览', tw:'展開全部 14 個作品，按類型瀏覽', en:'Show all 14 projects, browse by type' },
     archiveHide:     { zh:'收起全部作品', tw:'收起全部作品', en:'Hide all projects' },
@@ -65,21 +63,16 @@ window.I18N = {
     viewFullResume:  { zh:'查看完整简历 ↗', tw:'查看完整履歷 ↗', en:'View full résumé ↗' },
     contactMe:       { zh:'联系我 ↗', tw:'聯絡我 ↗', en:'Contact me ↗' },
     experience:      { zh:'EXPERIENCE / 经历', tw:'EXPERIENCE / 經歷', en:'EXPERIENCE' },
-    experienceTitle: { zh:'创意，在现场生长。', tw:'創意，在現場生長。', en:'Ideas grow on set.' },
+
     recognition:     { zh:'RECOGNITION / 荣誉', tw:'RECOGNITION / 榮譽', en:'RECOGNITION' },
-    recognitionTitle:{ zh:'被看见的方法论。', tw:'被看見的方法論。', en:'Methods worth recognizing.' },
 
     capIndex:        { zh:'03 / A WAY OF WORKING', tw:'03 / 工作方式', en:'03 / A WAY OF WORKING' },
-    capTitle1:       { zh:'从想法，', tw:'從想法，', en:'From an idea' },
-    capTitle2:       { zh:'到最后一帧。', tw:'到最後一幀。', en:'to the final frame.' },
-    capIntro1:       { zh:'创意判断、影像表达与商业执行。', tw:'創意判斷、影像表達與商業執行。', en:'Creative judgment, visual expression, commercial execution.' },
-    capIntro2:       { zh:'在具体的作品里，看我的工作方式。', tw:'在具體的作品裡，看我的工作方式。', en:'See how I work, in the work itself.' },
+
     creativeAbility: { zh:'创作能力', tw:'創作能力', en:'Capabilities' },
     seeWork:         { zh:'SEE IT IN THE WORK ↗', tw:'作品中見 ↗', en:'SEE IT IN THE WORK ↗' },
 
     contactIndex:    { zh:'04 / GET IN TOUCH', tw:'04 / 聯絡我', en:'04 / GET IN TOUCH' },
-    contactTitle1:   { zh:'下一步，', tw:'下一步，', en:'Next,' },
-    contactTitle2:   { zh:'一起创造。', tw:'一起創造。', en:'let’s create.' },
+
     zcool:           { zh:'站酷作品集 ↗', tw:'站酷作品集 ↗', en:'ZCOOL Portfolio ↗' },
     rights:          { zh:'© 2026 列粤湘 KOWTON LIE · ALL RIGHTS RESERVED', tw:'© 2026 列粵湘 KOWTON LIE · 版權所有', en:'© 2026 KOWTON LIE · ALL RIGHTS RESERVED' },
     designed:        { zh:'DESIGNED WITH INTENT', tw:'用心設計', en:'DESIGNED WITH INTENT' },
