@@ -321,5 +321,12 @@
   renderAll();
 
   var nav=$('#nav');
-  window.addEventListener('scroll',function(){nav.classList.toggle('scrolled',window.scrollY>40)},{passive:true});
+  var toolbar=$('.work-toolbar');
+  window.addEventListener('scroll',function(){
+    nav.classList.toggle('scrolled',window.scrollY>40);
+    if(toolbar){
+      var navH=nav.getBoundingClientRect().height;
+      toolbar.classList.toggle('stuck', toolbar.getBoundingClientRect().top<=navH+1);
+    }
+  },{passive:true});
 })();
