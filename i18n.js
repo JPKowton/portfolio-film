@@ -40,9 +40,9 @@ window.I18N = {
     conceptMotion:   { zh:'CONCEPT → IMAGE → MOTION', tw:'概念 → 图像 → 动态', en:'CONCEPT → IMAGE → MOTION' },
     heroFootCn:      { zh:'从创意脚本到最终成片。', tw:'從創意腳本到最終成片。', en:'From script to final cut.' },
 
-    workIndex:       { zh:'01 / SELECTED WORK', tw:'01 / 精選作品', en:'01 / SELECTED WORK' },
-    workTitle1:      { zh:'让作品，', tw:'讓作品，', en:'Let the work' },
-    workTitle2:      { zh:'先说话。', tw:'先說話。', en:'speak first.' },
+    workIndex:       { zh:'02 / FULL ARCHIVE', tw:'02 / 全部作品', en:'02 / FULL ARCHIVE' },
+    workTitle1:      { zh:'全部作品，', tw:'全部作品，', en:'All work,' },
+    workTitle2:      { zh:'按类型查看。', tw:'按類型查看。', en:'by type.' },
     workKicker:      { zh:'COMMERCIAL & PERSONAL EXPLORATIONS', tw:'商業與個人探索', en:'COMMERCIAL & PERSONAL EXPLORATIONS' },
     workIntro1:      { zh:'把品牌诉求，转化为值得被记住的画面。', tw:'把品牌訴求，轉化為值得被記住的畫面。', en:'Turning brand needs into memorable imagery.' },
     workIntro2:      { zh:'从商业交付到自研探索，这里有一批答案。', tw:'從商業交付到自研探索，這裡有一批答案。', en:'From commercial delivery to self-initiated explorations.' },
