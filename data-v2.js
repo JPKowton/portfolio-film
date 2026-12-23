@@ -43,7 +43,7 @@ window.PORTFOLIO_DATA = {
         "es": "Coste por registro"
       },
       {
-        "num": "14",
+        "num": "13",
         "label": "案例",
         "en": "Case studies",
         "tw": "案例",

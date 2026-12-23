@@ -14,7 +14,7 @@
   function setText(el,v){ if(el && v!=null) el.textContent=v; }
   function ui(key){ var e=I.ui[key]; return e ? (e[LANG]!=null?e[LANG]:(e.zh||'')) : ''; }
   function applyStatic(){
-    $$('[data-i18n]').forEach(function(el){ var v=ui(el.dataset.i18n); if(v) el.innerHTML=v.replace(/\n/g,'<br>'); });
+    $$('[data-i18n]').forEach(function(el){ var v=ui(el.dataset.i18n); if(v!=null) el.innerHTML=v.replace(/\n/g,'<br>'); });
     document.documentElement.lang = LANG==='tw'?'zh-Hant':(LANG==='en'?'en':(LANG==='ja'?'ja':(LANG==='es'?'es':'zh-Hant')));
     $$('#langSwitch button').forEach(function(b){ b.classList.toggle('on', b.dataset.lang===LANG); });
   }
@@ -89,9 +89,9 @@
       var d=document.createElement('div'); d.className='cap cap-text';
       var title=ui('cap'+(i+1))||c.title, desc=ui('cap'+(i+1)+'Desc')||c.desc;
       var proj=(D.projects||[]).filter(function(x){return x.frame===CAP_PROJ[i];})[0];
-      d.innerHTML='<div class="top"><span>'+c.no+' / '+c.en+'</span><span>'+ui('creativeAbility')+'</span></div>'+
+      d.innerHTML='<div class="top"><span>'+c.no+' / '+c.en+'</span><span class="cap-link">'+(proj?pt(proj,'title'):'')+'</span></div>'+
         '<h3>'+title+'</h3><p>'+desc+'</p>'+
-        '<button class="see">'+ui('seeWork')+' <span>↗</span></button>';
+        '<button class="see">'+ui('viewCase')+' <span>↗</span></button>';
       d.querySelector('.see').addEventListener('click',function(){ if(proj) openCase(proj); });
       cg.appendChild(d);
     });
@@ -222,8 +222,14 @@
     var cell=document.createElement('figure');
     cell.className='cat-cell'+(isVideo?' cat-video-cell':'');
     cell.dataset.group=gk;
+    cell.tabIndex=0;
+    cell.setAttribute('role','button');
+    cell.setAttribute('aria-label', pt(p,'title'));
     cell.innerHTML=html;
     cell.addEventListener('click',function(){ openCase(p); });
+    cell.addEventListener('keydown',function(e){
+      if(e.key==='Enter'||e.key===' '){ e.preventDefault(); openCase(p); }
+    });
     wall.appendChild(cell);
   }
   function renderProjects(){
